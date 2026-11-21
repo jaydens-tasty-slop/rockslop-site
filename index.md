@@ -6,9 +6,9 @@ description: "Rockslop: Unofficial Rockbox Builds for Cheap MP3 Players"
 ---
 
 # rockslop
-## Unofficial Rockbox Builds for Cheap MP3 Players
+## Unofficial [Rockbox](https://www.rockbox.org/) Builds for Cheap MP3 Players
 
-Unofficial [Rockbox](https://www.rockbox.org/) builds for cheap MP3 players you can buy new right now!
+That you can buy new right now!
 
 Rockbox is open source custom firmware that turns your cheap MP3 player from something painful to something delightful to use. And these builds have like 300 games too. See [Why Rockbox](https://www.rockbox.org/wiki/WhyRockbox)
 
