@@ -21,6 +21,19 @@ Contributions are welcome! I'll be pretty liberal about merging new hardware sup
 
 The [auto-rockbox](https://github.com/jaydens-tasty-slop/auto-rockbox) project contains agent instructions and a test suite for entirely hands-off rockbox ports. If you can get a player into download mode, and it has a documented boot ROM, a frontier LLM can probably do a port. If you follow the checklist in arb I'll probably accept it.
 
+See my [blog post](https://jayd.ml/2026/11/14/rockbox-on-yp3.html) for more details
+on how these ports happen.
+
+#### Hardware Required:
+
+- Webcam with autofocus
+- Line-in + 3.5mm aux cable
+- Bluetooth adapter
+
+For audio tuning:
+- 3.5mm Y cable / splitter
+- Headphones
+
 ## Source
 
 | Repository | What it is |

@@ -14,7 +14,7 @@ Rockbox is open source custom firmware that turns your cheap MP3 player from som
 
 [Download rockslop]({{ site.releases_url }}){: .btn .btn-primary .fs-5 }
 
-> **Note:** Rockbox is an old, mature project, but these ports are 100% vibecoded. I haven't looked at the code, but most targets have hundreds of hours of bench testing and work well.
+> **Note:** Rockbox is an old, mature project, but these ports are **100% vibecoded**. I haven't looked at the code, but most targets have hundreds of hours of bench testing and work well.
 
 ### [rockslop features over Rockbox]({{ '/features/' | relative_url }})
 
