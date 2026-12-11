@@ -5,6 +5,6 @@
 {% for p in list %}| [{{ p.title }}]({{ p.url | relative_url }}){% if p.name_from == "ours" %}\*{% endif %} | {% if include.failed %}{{ p.chip }} | {% endif %}{% include badge.html state=p.state %} | {{ p.blurb }} |
 {% endfor %}
 {% assign ours = list | where: "name_from", "ours" %}{% if ours.size > 0 %}
-\* A name we made up: you won't find it on the player or its box.
+\* Rockslop internal name made up to disambiguate, not on packaging or anywhere else.
 {: .fs-2 }
 {% endif %}
