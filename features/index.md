@@ -38,7 +38,7 @@ Cool projects I found to add to Rockbox. Minecraft demake included!
 {% endif %}{% endfor %}
 ## Other Handhelds
 
-Most of the new plugins are ports from other open source handheld projects. Warning: very poorly tested! Please report bugs on GitHub.
+Most of the new plugins are ports from other open source handheld projects. Warning: very poorly tested! Please [report bugs on GitHub]({{ site.issues_url }}).
 
 {% for f in site.data.plugin_families %}{% assign games = site.data.plugins[f.id] %}### {{ f.title }}
 

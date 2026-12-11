@@ -58,12 +58,15 @@ hardware_notes: |-
   | Turned on and off by | Holding center | Slide switch on the bottom | Slide switch on top | Power key |
   | Reset pinhole | On the right | None | None | Yes |
   | Screen | 128x160 | 128x160 | 128x160 | 2.8" touchscreen |
-  | Look | Black, as far as we know | Plastic, bright colors (ours is pink) | Aluminum | Metal frame, black |
+  | Look | Black, as far as we know | Plastic, in six colors, black included | Aluminum | Metal frame, black |
   | SD card slot | Left | Right edge | Top | Left |
   | USB | USB-C | USB-C | Micro-USB | USB-C |
   | Stock Bluetooth name | YP3_… | spark_… | spark_… | YP3_… |
   | **Download mode key** | **Down** | **Left** | **Right** | **Vol Up** |
   | Rockbox | Released | In development | In development | Not yet |
+
+  A black YP3-S looks a lot like a YP3, so go by the keys, not the color: printed labels and a slide
+  switch on the bottom make a YP3-S; symbols molded into the keys and no switch make a YP3.
 
   YP3-S, YP3-A and YP3-T28M are names we made up: nothing on those players or their boxes says them.
 

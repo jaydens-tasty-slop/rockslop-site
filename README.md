@@ -47,10 +47,11 @@ make help
 - **Photos**: the carousel at the top of each player page shows whatever is in
   `assets/images/<id>/`, picked up by file name (`<id>_<view>.jpg`, e.g.
   `yp3_front.jpg`) and shown in this order of views:
-  `marketing, front_rockbox, front_stock, front, back, left, right, top, bottom,
+  `marketing, colors, front_rockbox, front_stock, front, back, left, right, top, bottom,
   packaging_front, packaging_back, packaging_left, packaging_right,
   packaging_top, packaging_bottom, manual` (`.jpg`, 1000 px on the long side
-  at quality 80; `<id>_marketing.jpg` cropped to the player, 640 px at 82).
+  at quality 80; `<id>_marketing.jpg` cropped to the player, 640 px at 82;
+  `<id>_colors.jpg`, a listing photo of the colors on sale, likewise).
   Originals live in `pics/` (not committed).
 - **The call to action**: `releases_url` in `_config.yml`, used by every
   button.

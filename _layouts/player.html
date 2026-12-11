@@ -72,10 +72,21 @@ Player page template. Everything comes from the page's front matter
 
 {{ page.install }}
 
-{% endif %}{% if page.problems %}## Known problems
+{% endif %}{% assign has_build = false %}{% if page.state == "released" or page.state == "dev" %}{% assign has_build = true %}{% endif %}{% if page.problems or has_build %}## Known problems
 
-{{ page.problems }}
-{% endif %}
+{% if page.problems %}{{ page.problems }}
+
+{% endif %}{% if has_build %}{% capture bug_body %}Player: {{ page.title }}
+Version (System > Rockbox Info):
+
+What happened:
+
+What you expected:
+
+How to make it happen again:
+{% endcapture %}[Report a bug on the {{ page.title }}]({{ site.issues_url }}/new?title={{ "[" | append: page.title | append: "] " | url_encode }}&body={{ bug_body | url_encode }}){: .btn .btn-outline }
+{: .mt-4 }
+{% endif %}{% endif %}
 {%- endcapture -%}
 {{ bottom | markdownify }}
 {{ content }}

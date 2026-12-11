@@ -10,6 +10,8 @@ baseurl: ""
 # The one call to action on the whole site.
 releases_url: "https://github.com/jaydens-tasty-slop/rockslop/releases"
 repo_url: "https://github.com/jaydens-tasty-slop/rockslop"
+# Bug reports go to the Rockbox fork, for every player and the flasher alike.
+issues_url: "https://github.com/jaydens-tasty-slop/rockbox/issues"
 
 theme: just-the-docs
 # Our look: _sass/color_schemes/rockslop.scss and _sass/custom/custom.scss.
@@ -44,22 +46,29 @@ favicon_ico: "/assets/images/favicon.svg"
 # "Donate to Rockbox" (here and in the sidebar below) is Rockbox's own PayPal
 # donation button from rockbox.org. The money goes to the Rockbox project,
 # not to rockslop.
-# Header links: the donation link, then the one call to action.
+# Header links: the donation link, bug reports, then the one call to action
+# (the last link is drawn as the yellow button).
 aux_links:
   "Donate to Rockbox":
     - "https://www.paypal.com/donate/?hosted_button_id=BTE95P4QL87E4"
+  "Report a bug":
+    - "https://github.com/jaydens-tasty-slop/rockbox/issues"
   "Releases":
     - "https://github.com/jaydens-tasty-slop/rockslop/releases"
 aux_links_new_tab: false
 
-# Sidebar link under the page list.
+# Sidebar links under the page list. "Report a bug" is outlined in custom.scss.
 nav_external_links:
+  - title: Report a bug
+    url: "https://github.com/jaydens-tasty-slop/rockbox/issues"
+    opens_in_new_tab: true
   - title: Donate to Rockbox
     url: "https://www.paypal.com/donate/?hosted_button_id=BTE95P4QL87E4"
     opens_in_new_tab: true
 
 footer_content: >-
   rockslop is unofficial and experimental. This site is not affiliated with the Rockbox project.
+  <a href="https://github.com/jaydens-tasty-slop/rockbox/issues">Report a bug</a>.
   <a href="https://github.com/jaydens-tasty-slop/rockslop-site">Site source</a>.
 
 callouts:

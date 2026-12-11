@@ -22,6 +22,19 @@ body::before {
 }
 .btn-primary { color: #0b0c0f; font-weight: 600; }
 
+// "Report a bug": outlined in the accent, so it stands out without competing
+// with the yellow download button.
+.aux-nav a[href*="/rockbox/issues"],
+.site-nav .nav-list-link[href*="/rockbox/issues"] {
+  border: 1px solid #ffc21a;
+  border-radius: 3px;
+  color: #ffd45c;
+  font-weight: 600;
+}
+.aux-nav a[href*="/rockbox/issues"] { padding: .3rem .8rem; margin-right: .5rem; }
+// Sidebar: hug the text, which stays in line with the page links above.
+.site-nav .nav-list-link[href*="/rockbox/issues"] { display: inline-flex; gap: .3rem; width: auto; margin: .25rem 0 .25rem 1.25rem; padding-left: .75rem; padding-right: .75rem; }
+
 // Callout for the "Write me" placeholders.
 blockquote.todo { border-left: 3px dashed #ffc21a; }
 

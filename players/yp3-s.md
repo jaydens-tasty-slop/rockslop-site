@@ -25,6 +25,8 @@ hardware_notes: |-
   - **Keys:** wired differently from the YP3 and YP3-A because nothing is sacred
   - **Power:** a slide switch on the bottom
   - **SD card:** the slot is on the right-hand edge.
+  - **Colors:** sold in pink, red, blue, green, black and white, all with printed key labels. A black one
+    looks a lot like a YP3: [the family table](/players/yp3/#yp3-family) shows how to tell them apart.
 
 problems: ""
 # install: ""
@@ -59,8 +61,8 @@ hardware:
     Speaker: "? (grill on the back)"
   Physical:
     USB: "USB-C"
-    Battery: "?"
-    Case: "Plastic, bright colors (mine is pink)"
+    Battery: "150 mAh LiPo (from another owner's unit)"
+    Case: "Plastic: pink, red, blue, green, black or white (mine is pink)"
 
 # --- Getting to download mode ---
 download:
