@@ -14,7 +14,7 @@ Rockslop adds player support, as well as a collection of themes for each player.
 
 - **Bluetooth audio.** volume and play/pause,  headset battery level. Under Settings > Bluetooth menu.
   - **Bluetooth gamepads and keyboards.** Pure AI psychosis, I wanted to see if the agent owned the bluetooth stack enough to add PS4 controller support. It did! A DualShock 4/generic BT controller (not LE) or a keyboard can be used
-- **Better FM radio.** Enhanced RDS (programme type, call letters, clock time, RadioText Plus) and FM recording to WAV.
+- **Better FM radio.** Enhanced RDS (program type, call letters, clock time, RadioText Plus) and FM recording to WAV.
 - **Charge limit.** A setting from 100 % down to 50 %, with battery monitoring and a charge guard 
 - **Touchscreen.** Lots of rewrites around touchscreen players to make touch a first class experience under Rockbox.
 

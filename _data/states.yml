@@ -1,4 +1,4 @@
-# Status vocabulary. `cls` is a Just the Docs label colour (empty = plain text).
+# Status vocabulary. `cls` is a Just the Docs label color (empty = plain text).
 working:  { label: Working,  cls: label-green }
 partial:  { label: Partial,  cls: label-yellow }
 broken:   { label: Broken,   cls: label-red }

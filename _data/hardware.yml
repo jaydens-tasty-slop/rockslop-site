@@ -1,6 +1,7 @@
 # Hardware comparison rows, in order. Values live in each player's file
 # (players/<id>.md, `hardware:`). The download-mode and playback-hours
-# rows are generated from `download:` and `battery:`.
+# rows are generated from `download:` and `battery:`. "Stock Bluetooth name" is
+# what a phone sees from the stock firmware; cut any per-player suffix to "…".
 - group: "Processor"
   rows: ["SoC", "CPU"]
 - group: "Memory"
@@ -8,6 +9,6 @@
 - group: "Display & input"
   rows: ["Display", "Touch", "Buttons"]
 - group: "Wireless & audio"
-  rows: ["Bluetooth", "FM radio", "Microphone", "Speaker"]
+  rows: ["Bluetooth", "Stock Bluetooth name", "FM radio", "Microphone", "Speaker"]
 - group: "Physical"
   rows: ["USB", "Battery", "Case"]

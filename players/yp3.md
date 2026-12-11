@@ -8,13 +8,21 @@ permalink: /players/yp3/
 # --- Identity ---
 player: yp3
 state: released          # a key of _data/states.yml
+# Where the name comes from: ours (made up: marked * in lists), firmware (stock's own name) or maker.
+name_from: firmware
+name_note: "Its stock firmware is yp3_2.0.43, and its Bluetooth name starts YP3_."
+# no_flasher: true        # rockslop can't install it yet: hides the Download button
 blurb: "$9 mp3 player with bluetooth, running rockbox! Best budget option"
-stock_firmware: "?"
+stock_firmware: "yp3_2.0.43"
+# Our own, subjective grade for how the player feels in the hand (shown in "At a glance" and the hardware table).
+build_quality: { grade: "B", note: "Cheap and functional. Grippy coating; the buttons feel nice and have their symbols molded in." }
 
 intro: |-
   Rockbox on a $9 MP3 player! Cheap, but usable, and working bluetooth. 512 KiB SRAM means some features had to be cut.
 
   **Important:** Up and Left on D-Pad are the home guesture!
+
+  **Check it's a YP3 before you flash:** [three look-alikes share its chip](#yp3-family) and need their own builds.
   
 hardware_notes: |-
   ### Pros
@@ -36,7 +44,34 @@ hardware_notes: |-
   * Missing Codecs: WMA Pro, Musepack (MPC), RealAudio (Cook), and the chiptune formats 
     SID, NSF, VGM, KSS, HES, SGC, ASAP. WavPack (16-bit), (24-bit/96 kHz)
 
-  ## Identifying a YP3
+  ## Telling the YP3 family apart
+  {: #yp3-family }
+
+  Four players use the same chip: the YP3 and three look-alikes. Over USB they look identical: the same IDs, names and serial number,
+  in stock firmware and in download mode. Neither this site nor rockslop's flasher can tell them apart, so
+  check yours by eye. Each needs its own build: one made for another board shows a garbled screen.
+
+  | | YP3 | [YP3-S](/players/yp3-s/) | [YP3-A](/players/yp3-a/) | [YP3-T28M](/players/yp3-t28m/) |
+  | --- | --- | --- | --- | --- |
+  | Keys | D-pad + center only | D-pad + center | D-pad + center | Power, Vol+, Vol- |
+  | Key markings | Symbols molded into the keys | M, VOL and arrows printed on a round pad | MENU, VOL and arrows on a white ring | None |
+  | Turned on and off by | Holding center | Slide switch on the bottom | Slide switch on top | Power key |
+  | Reset pinhole | On the right | None | None | Yes |
+  | Screen | 128x160 | 128x160 | 128x160 | 2.8" touchscreen |
+  | Look | Black, as far as we know | Plastic, bright colors (ours is pink) | Aluminum | Metal frame, black |
+  | SD card slot | Left | Right edge | Top | Left |
+  | USB | USB-C | USB-C | Micro-USB | USB-C |
+  | Stock Bluetooth name | YP3_… | spark_… | spark_… | YP3_… |
+  | **Download mode key** | **Down** | **Left** | **Right** | **Vol Up** |
+  | Rockbox | Released | In development | In development | Not yet |
+
+  YP3-S, YP3-A and YP3-T28M are names we made up: nothing on those players or their boxes says them.
+
+  Beware the [YP3-A look-alike](/players/failed/yp3-a-lookalike/), a different model that looks almost
+  exactly like the YP3-A but has a mini-USB port and a speaker grill on the back. We never found out
+  what's inside it.
+
+  ### Identifying a YP3
 
   There are lots of clones that look like each other. The YP3 specifically:
 
@@ -72,16 +107,17 @@ hardware:
   Display & input:
     Display: "128x160, GC9106"
     Touch: "No"
-    Buttons: "D-pad + centre, reset pinhole"
+    Buttons: "D-pad + center, reset pinhole"
   Wireless & audio:
     Bluetooth: "Yes"
+    Stock Bluetooth name: "YP3_…"
     FM radio: "RDA5807"
     Microphone: "On the board, no port in the case"
     Speaker: "Yes (mono)"
   Physical:
     USB: "USB-C"
     Battery: "?"
-    Case: "?"
+    Case: "Plastic with a grippy coating"
 
 # --- Getting to download mode ---
 download:
@@ -126,7 +162,7 @@ features:
   DSP and effects: { state: partial, note: "Missing: crossfade, pitch and speed control, surround (left out to save RAM). EQ, compressor, tone and ReplayGain work." }
   Cuesheets: { state: missing, note: "Left out to save RAM." }
   Skins and themes: working
-  Theme backdrop pictures: { state: missing, note: "Each is a 40 KiB frame; skins keep their colours and icons." }
+  Theme backdrop pictures: { state: missing, note: "Each is a 40 KiB frame; skins keep their colors and icons." }
   Album art: { state: missing, note: "No RAM for cover bitmaps." }
   Other UI languages: { state: missing, note: "English only. Translations are planned." }
   Voice and spoken menus: { state: missing, note: "No voice files or talk support." }
@@ -158,7 +194,7 @@ features:
 status:
   Core:
     - { name: Boot and power-on, state: working, note: "Runs in place from SPI NOR; the stock bootloader hands over." }
-    - { name: Real power-off and wake, state: working, note: "Centre key, about 3 s to power on. On USB the chip restarts instead of powering off, as stock." }
+    - { name: Real power-off and wake, state: working, note: "Center key, about 3 s to power on. On USB the chip restarts instead of powering off, as stock." }
     - { name: Recovery to download mode, state: working, note: "A watchdog returns a hung player to the ROM's USB mode." }
     - { name: Second CPU core, state: planned, note: "Both cores are Cortex-M4. Rockbox runs on one." }
   Display & input:

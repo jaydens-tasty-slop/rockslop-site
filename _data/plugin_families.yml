@@ -7,7 +7,7 @@
   library: { text: Arduboy2 library, url: "https://github.com/MLXXXp/Arduboy2" }
 - id: pokitto
   title: Pokitto
-  blurb: Games for the Pokitto, a small colour handheld. A layer written against PokittoLib runs the games unchanged.
+  blurb: Games for the Pokitto, a small color handheld. A layer written against PokittoLib runs the games unchanged.
   upstream: { text: PokittoLib, url: "https://github.com/pokitto/PokittoLib" }
 - id: flipper
   title: Flipper Zero

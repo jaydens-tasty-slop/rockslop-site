@@ -5,7 +5,7 @@ the rockslop project (a Rockbox flasher for cheap MP3 players).
 
 Jekyll + [Just the Docs](https://just-the-docs.com), deployed with GitHub
 Pages. The look (quiet dark theme with a chequered strip and a yellow button) is
-mostly colours: `_sass/color_schemes/rockslop.scss` and `_sass/custom/custom.scss`.
+mostly colors: `_sass/color_schemes/rockslop.scss` and `_sass/custom/custom.scss`.
 
 ## Working on it
 
@@ -37,7 +37,7 @@ make help
   demos are in `_data/plugins/native.yml`; each port family (Arduboy, Pokitto,
   Flipper Zero, ...) is described in `_data/plugin_families.yml`, with every
   game in `_data/plugins/<family>.yml` (name, author, source URL, commit,
-  licence) and one page per family in `features/`. The game lists were
+  license) and one page per family in `features/`. The game lists were
   generated from the credits in the rockbox tree's plugin sources
   (`apps/plugins/<family>/`), so re-check them against the source when the
   tree changes.
@@ -45,9 +45,12 @@ make help
   `title` and a one-line `description`). They list on `/announcements/`, the
   home page and the Atom feed at `/feed.xml`. The welcome post is filler.
 - **Photos**: the carousel at the top of each player page shows whatever is in
-  `assets/images/<id>/`, picked up by file name and shown in this order:
-  `marketing, front_rockbox, front, back, left, right, top, bottom,
-  packaging_front, packaging_back` (`.jpg`, about 1000 px on the long side).
+  `assets/images/<id>/`, picked up by file name (`<id>_<view>.jpg`, e.g.
+  `yp3_front.jpg`) and shown in this order of views:
+  `marketing, front_rockbox, front_stock, front, back, left, right, top, bottom,
+  packaging_front, packaging_back, packaging_left, packaging_right,
+  packaging_top, packaging_bottom, manual` (`.jpg`, 1000 px on the long side
+  at quality 80; `<id>_marketing.jpg` cropped to the player, 640 px at 82).
   Originals live in `pics/` (not committed).
 - **The call to action**: `releases_url` in `_config.yml`, used by every
   button.

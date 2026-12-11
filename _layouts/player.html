@@ -12,21 +12,24 @@ Player page template. Everything comes from the page's front matter
 {%- capture top -%}
 {% if page.intro %}{{ page.intro }}{% else %}{% include todo.html text="Two or three sentences: what this player is, where it's sold, roughly what it costs, who it suits. Add the sold-as names and brands people will search for." %}{% endif %}
 
-{% if page.state == "released" or page.state == "dev" %}[Download rockslop]({{ site.releases_url }}){: .btn .btn-primary }
+{% unless page.no_flasher %}{% if page.state == "released" or page.state == "dev" %}[Download rockslop]({{ site.releases_url }}){: .btn .btn-primary }
 
-{% endif %}## At a glance
+{% endif %}{% endunless %}## At a glance
 
 | Spec | Detail |
 | --- | --- |
 | {% if page.failed %}Verdict{% else %}Status{% endif %} | {% include badge.html state=page.state %} |
-| SoC | {{ page.hardware["Processor"]["SoC"] }} |
+{% if page.name_from %}| Name | {% case page.name_from %}{% when "ours" %}Made up by us: nothing on the player or its box says it{% when "firmware" %}From the stock firmware{% when "maker" %}The maker's model name{% endcase %}{% if page.name_note %}. {{ page.name_note }}{% endif %} |
+{% endif %}| SoC | {{ page.hardware["Processor"]["SoC"] }} |
 | CPU | {{ page.hardware["Processor"]["CPU"] }} |
 | RAM | {{ page.hardware["Memory"]["RAM"] }} |
 | Code storage | {{ page.hardware["Memory"]["Code storage"] }} |
 | XIP | {{ page.hardware["Memory"]["Execute in place (XIP)"] }} |
 | Display | {{ page.hardware["Display & input"]["Display"] }} |
 | Buttons | {{ page.hardware["Display & input"]["Buttons"] | default: "?" }} |
-{% if page.stock_firmware %}| Stock firmware | {{ page.stock_firmware }} |
+{% assign btname = page.hardware["Wireless & audio"]["Stock Bluetooth name"] %}{% if btname and btname != "?" %}| Stock Bluetooth name | {{ btname }} |
+{% endif %}{% if page.build_quality %}| Build quality (subjective) | **{{ page.build_quality.grade }}**: {{ page.build_quality.note }} |
+{% endif %}{% if page.stock_firmware %}| Stock firmware | {{ page.stock_firmware }} |
 {% endif %}{% assign sa = page.sold_as %}| Manufacturer | {% if sa.maker.url %}[{{ sa.maker.name }}]({{ sa.maker.url }}){% elsif sa.maker %}{{ sa.maker.name }}{% else %}Unknown{% endif %} |
 | Also known as | {% for n in sa.names %}{% if n.url %}[{{ n.name }}]({{ n.url }}){% else %}{{ n.name }}{% endif %}{% if n.note %} ({{ n.note }}){% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}{% if sa.note %}{% if sa.names %}. {% endif %}{{ sa.note }}{% endif %}{% unless sa.names or sa.note %}?{% endunless %} |
 {% if sa.ids %}| Identifiers | {{ sa.ids | join: ", " }} |

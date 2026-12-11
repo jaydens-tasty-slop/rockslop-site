@@ -5,8 +5,10 @@
 {%- for p in list %}
   <li>
     <a href="{{ p.url | relative_url }}">
-      <img src="{{ '/assets/images/' | append: p.player | append: '/marketing.jpg' | relative_url }}" alt="{{ p.title }}" loading="lazy">
-      <span class="player-grid-name">{{ p.title }}</span>
+{%- assign photo = '/assets/images/' | append: p.player | append: '/' | append: p.player | append: '_marketing.jpg' -%}
+{%- assign found = site.static_files | where: "path", photo | first %}
+      {% if found %}<img src="{{ photo | relative_url }}" alt="{{ p.title }}" loading="lazy">{% else %}<span class="player-grid-nophoto">No photo yet</span>{% endif %}
+      <span class="player-grid-name">{{ p.title }}{% if p.name_from == "ours" %}*{% endif %}</span>
       {% include badge.html state=p.state %}
     </a>
   </li>

@@ -2,5 +2,9 @@
 {%- if include.failed -%}{%- assign list = all | where: "failed", true -%}{%- else -%}{%- assign list = all | where_exp: "p", "p.failed != true" -%}{%- endif -%}
 | Player | {% if include.failed %}Chip | Verdict | Why{% else %}Status | About{% endif %} |
 | --- | --- | --- |{% if include.failed %} --- |{% endif %}
-{% for p in list %}| [{{ p.title }}]({{ p.url | relative_url }}) | {% if include.failed %}{{ p.chip }} | {% endif %}{% include badge.html state=p.state %} | {{ p.blurb }} |
+{% for p in list %}| [{{ p.title }}]({{ p.url | relative_url }}){% if p.name_from == "ours" %}\*{% endif %} | {% if include.failed %}{{ p.chip }} | {% endif %}{% include badge.html state=p.state %} | {{ p.blurb }} |
 {% endfor %}
+{% assign ours = list | where: "name_from", "ours" %}{% if ours.size > 0 %}
+\* A name we made up: you won't find it on the player or its box.
+{: .fs-2 }
+{% endif %}

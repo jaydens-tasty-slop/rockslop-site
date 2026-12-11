@@ -1,10 +1,11 @@
 {%- include players-cols.html -%}
 {%- assign cols = ported_players -%}
-|  |{% for c in cols %} [{{ c.title }}]({{ c.url | relative_url }}) |{% endfor %}
+|  |{% for c in cols %} [{{ c.title }}]({{ c.url | relative_url }}){% if c.name_from == "ours" %}\*{% endif %} |{% endfor %}
 | --- |{% for c in cols %} --- |{% endfor %}
 {% for g in site.data.hardware %}| **{{ g.group }}** |{% for c in cols %} |{% endfor %}
 {% for row in g.rows %}| {{ row }} |{% for c in cols %}{% assign grp = c.hardware[g.group] %} {{ grp[row] | default: "?" }} |{% endfor %}
-{% endfor %}{% endfor %}| **Download mode & USB IDs** |{% for c in cols %} |{% endfor %}
+{% endfor %}{% endfor %}| Build quality (subjective) |{% for c in cols %} {% if c.build_quality %}<span title="{{ c.build_quality.note | escape }}">{{ c.build_quality.grade }}</span>{% else %}?{% endif %} |{% endfor %}
+| **Download mode & USB IDs** |{% for c in cols %} |{% endfor %}
 | Enter download mode |{% for c in cols %} {{ c.download.short | default: "?" }} |{% endfor %}
 | USB ID, stock |{% for c in cols %}{% assign u = c.download.usb.stock %} {% if u %}`{{ u.id }}`{% else %}?{% endif %} |{% endfor %}
 | USB ID, download mode |{% for c in cols %}{% assign u = c.download.usb.download %} {% if u %}`{{ u.id }}`{% else %}?{% endif %} |{% endfor %}

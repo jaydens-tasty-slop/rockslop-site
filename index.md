@@ -22,6 +22,8 @@ Rockbox is open source custom firmware that turns your cheap MP3 player from som
 * Over 300 new plugins! (mostly ports)
 * Run a language model on your MP3 player!
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/4_XmC1UqO1U?si=9amyR12RE8rQxcsq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 [See more]({{ '/features/' | relative_url }})
 
 ### [Supported players]({{ '/players/' | relative_url }})

@@ -43,8 +43,10 @@ The YP3 particularly needs a fast SD card since there isn't RAM for large buffer
 rockslop-flasher will walk you through it
 rockslop-flasher can return you to stock whenever you want
 
+## 5. Pick a theme!
 
-## 5. Rock out ;)
+[There are tons of fun themes that ship with your player](https://jayd.ml/2026/11/14/rockbox-on-yp3.html#themes). Pick one out! The stock one is the most boring one.
+
 
 ## Something went wrong!
 
