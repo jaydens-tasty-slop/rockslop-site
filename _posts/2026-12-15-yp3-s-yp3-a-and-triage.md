@@ -1,8 +1,6 @@
 ---
 title: "Two more YP3 variants supported: YP3-S and YP3-A!"
 description: Two more YP3 variants are supported!
-# Draft: goes live with the YP3-S/A release (staging/make-release-patch.py removes this).
-published: false
 ---
 
 I just pushed builds for two new YP3 variants - the [YP3-S]({{ '/players/yp3-s/' | relative_url }}) and the [YP3-A]({{ '/players/yp3-a/' | relative_url }})!
@@ -18,13 +16,13 @@ center key like a regular YP3 that doesn't have a switch.
 ## rockslop Triage: help us help you!
 
 The latest builds of our rockslop flasher tool can triage an unknown player.
-See See [Triage a new player]({{ '/development/triage/' | relative_url }}) if
+See [Triage a new player]({{ '/development/triage/' | relative_url }}) if
 you have a YP3/YP4/Tengsen player that isn't already supported.
 
 ## Other fixes
 
 - Fix bugs that got the player stuck in recovery mode after a hang or reset
-- Gracefully handle a missing SD card with a diagram and a message instead of panicing
+- Gracefully handle a missing SD card with a diagram and a message instead of panicking
 - Fix a ghost select press on startup
 - Fix recharging after battery running completely flat
 - New plugins tell you how to escape them before launching
@@ -37,12 +35,13 @@ help you ID your variant, and it rejects exFAT cards. There is also an update
 check once a day.
 
 - New: Quiz to help you ID new MP3 player variants
-- New: way 
 - Fix: spurious "battery too low" warnings
 - New: once daily update checks
 - Fix: Safer restores matching your variant
 - New: `--all-gas-no-brakes-brick-my-player` flag for the flashers. Disables
   most of the checks. Probably a bad idea to use, but hey it's your player!
+
+This release is Rockbox `0414c0464e-261215` and rockslop `20261215_195705-fa68c97`.
 
 ## Found a bug?
 

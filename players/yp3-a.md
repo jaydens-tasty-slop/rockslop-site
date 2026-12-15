@@ -7,10 +7,9 @@ permalink: /players/yp3-a/
 
 # --- Identity ---
 player: yp3-a
-state: dev          # a key of _data/states.yml
+state: released          # a key of _data/states.yml
 name_from: ours
 name_note: "A for aluminum."
-no_flasher: true    # rockslop can't install it yet: no Download button
 blurb: "A YP3 in an aluminum case and micro USB. B- "
 stock_firmware: "yp3_2.0.0"
 build_quality: { grade: "C+", note: "Sharp aluminum edges, cheap plastic on the top and bottom, a recessed screen that flexes, printed lettering." }
@@ -29,8 +28,39 @@ hardware_notes: |-
   - **Power:** a cheapo slide switch on top, next to the microSD slot
   - **USB:** micro-USB, not USB-C (the [look-alike](#yp3-a-lookalike) has mini-USB)
 
-problems: ""
-# install: ""
+problems: |-
+  - **Clock:** sliding the power switch off resets the time, as it does on stock. Hold the center key
+    to switch off instead, and the time is kept.
+  - **No speaker:** the YP3-A doesn't have one, so the Speaker setting does nothing.
+  - **Headphones:** distortion measures a little higher than the YP3's. We haven't compared it with
+    the YP3-A's stock firmware yet.
+  - **CHIP-8 games:** some diagonal moves can't be pressed.
+  - **Bluetooth:** there's no factory Bluetooth address, so Rockbox keeps one on the SD card. A new or
+    reformatted card means pairing your headphones again.
+  - **Battery life:** not measured against stock yet. It's the YP3's chip, so we don't expect a difference.
+  - **As on the YP3:** some Opus files say "Not enough memory to play", and skipping into very large
+    folders can take several seconds.
+install: |-
+  Install it with rockslop, following the [install guide](/install/). Three things differ from the YP3:
+
+  1. On rockslop's connect screen, pick **YP3-A** under WHICH ONE?
+  2. Turn it off with the slide switch, not by holding the center key.
+  3. Hold **Right**, not Down, while you plug in USB.
+
+  rockslop reads the player before it writes anything, and won't install a build that isn't made for it.
+  The YP3, YP3-S and YP3-A share one build, which works out which board it's on when it starts. Before
+  the first install, rockslop backs up the whole flash to your computer: keep that backup, because it's
+  how rockslop takes you back to stock.
+
+  After installing:
+
+  - The first time it starts without USB, Rockbox shows a welcome screen. Press Home to close it. If you
+    don't, it closes after 30 seconds and comes back next time.
+  - **Home** is Up + Left, as on the YP3.
+  - **Switching off:** hold the center key. That keeps the clock; the slide switch cuts the power at once.
+  - **Leave the SD card in.** Without one, the player shows a "no card" picture and waits. On battery it
+    switches itself off after 5 minutes; press the center key to start it again.
+  - Games whose way out isn't obvious show their exit keys before they start.
 # battery_note: ""
 
 # --- Also known as ---
@@ -60,7 +90,7 @@ hardware:
     Stock Bluetooth name: "spark_…"
     FM radio: "?"
     Microphone: "? (a MIC hole on the bottom)"
-    Speaker: "?"
+    Speaker: "No"
   Physical:
     USB: "Micro-USB"
     Battery: "?"
@@ -96,7 +126,7 @@ download:
 battery:   # omit a value if not measured yet
   []
 
-# --- Features (states for the comparison table; the development build's) ---
+# --- Features (states for the comparison table; the released build's) ---
 features:
   Audio formats: { state: partial, note: "As the YP3: plays MP3, AAC, WMA, FLAC, ALAC, Vorbis, Opus and WAV; no Musepack, WMA Pro, RealAudio or chiptunes." }
   DSP and effects: { state: partial, note: "As the YP3: no crossfade, pitch and speed control or surround." }
@@ -115,34 +145,34 @@ features:
   Bookmarks: working
   Plugins and games: { state: working, note: "As the YP3." }
   Plugins run while music plays: { state: missing, note: "As the YP3: music stops while a plugin runs." }
-  Wired audio playback: working
+  Wired audio playback: { state: working, note: "Distortion a little higher than the YP3's; not yet compared with stock." }
   Bluetooth audio (A2DP): { state: working, note: "No factory address: Rockbox makes one from the SD card, so a new card means pairing again." }
   Bluetooth gamepads and keyboards: working
   Video playback: working
-  Built-in speaker: unknown
+  Built-in speaker: { state: na, note: "It has no speaker; the Speaker setting does nothing." }
   FM radio: unknown
   FM recording: unknown
   Microphone recording: unknown
-  Real power-off and wake: { state: partial, note: "The slide switch turns it off; Rockbox's own power-off isn't tested." }
+  Real power-off and wake: { state: working, note: "Hold the center key to switch off; that keeps the clock. The slide switch cuts the power at once." }
   Touchscreen: na
-  Real-time clock and alarm: { state: partial, note: "The alarm isn't tested, nor whether the time survives the switch." }
+  Real-time clock and alarm: { state: partial, note: "Keeps time while on. Sliding the switch off resets it, as on stock; holding the center key to switch off keeps it. The alarm isn't tested." }
   Charge limit: working
-  Flash with rockslop: { state: planned, note: "Not until the flasher can tell this board from a YP3." }
-  Return to stock with rockslop: planned
+  Flash with rockslop: { state: working, note: "Pick YP3-A under WHICH ONE? on the connect screen." }
+  Return to stock with rockslop: { state: working, note: "Writes back the backup rockslop made before the first install." }
 
-# --- Status table (state: a key of _data/states.yml; the development build's) ---
+# --- Status table (state: a key of _data/states.yml; the released build's) ---
 status:
   Core:
-    - { name: Boot and power-on, state: partial, note: "Boots from the SPI NOR like the YP3." }
-    - { name: Real power-off and wake, state: partial, note: "" }
+    - { name: Boot and power-on, state: working, note: "Boots from the SPI NOR like the YP3, and starts from its power switch." }
+    - { name: Real power-off and wake, state: working, note: "Hold the center key to switch off; that keeps the clock. The slide switch cuts the power at once." }
     - { name: Recovery to download mode, state: working, note: "Switch off, Right + USB. Rockbox and stock can also be sent there over USB, without the keys." }
   Display & input:
     - { name: LCD 128x160, state: working, note: "ST7735-type, right way up, right colors." }
     - { name: Buttons, state: working, note: "Hand-tested, Up + Left (Home) included. One stray Right seen once." }
   Audio:
     - { name: MP3 / FLAC / Vorbis / Opus / AAC / WMA, state: working, note: "Codecs load from the SD card, as on the YP3." }
-    - { name: Headphone output, state: working, note: "" }
-    - { name: Speaker, state: unknown, note: "" }
+    - { name: Headphone output, state: working, note: "Distortion a little higher than the YP3's; not yet compared with stock." }
+    - { name: Speaker, state: na, note: "No speaker." }
     - { name: Recording from the mic, state: unknown, note: "" }
   Radio & wireless:
     - { name: FM radio, state: unknown, note: "" }
@@ -152,10 +182,10 @@ status:
     - { name: microSD, state: working, note: "4-bit bus." }
     - { name: USB, state: working, note: "" }
   Power:
-    - { name: Battery monitoring, state: partial, note: "" }
+    - { name: Battery monitoring, state: working, note: "" }
     - { name: Charging control, state: working, note: "Charge Limit stops at the set level." }
   Software:
-    - { name: Real-time clock and alarm, state: partial, note: "Alarm and keeping time across the switch untested." }
+    - { name: Real-time clock and alarm, state: partial, note: "Sliding the switch off resets the time, as on stock; a center-key switch-off keeps it. Alarm untested." }
     - { name: Plugins and games, state: working, note: "As the YP3." }
     - { name: Video playback, state: working, note: "" }
 ---

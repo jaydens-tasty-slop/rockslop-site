@@ -38,9 +38,14 @@ MacOS, Linux, and Windows are supported.
 
 The YP3 particularly needs a fast SD card since there isn't RAM for large buffers. Use one with good random 4K read speeds!
 
+Format it as FAT32. Cards of 64 GB and up usually come as exFAT, and rockslop won't write to those: it shows a guide to reformatting.
+
 ## 4. Follow on screen instructions
 
 rockslop-flasher will walk you through it
+
+Got a [YP3-S]({{ '/players/yp3-s/' | relative_url }}) or a [YP3-A]({{ '/players/yp3-a/' | relative_url }})? Pick the YP3 in rockslop, then your model under WHICH ONE? on the connect screen. Each player's page lists what's different.
+
 rockslop-flasher can return you to stock whenever you want
 
 ## 5. Pick a theme!
@@ -51,3 +56,5 @@ rockslop-flasher can return you to stock whenever you want
 ## Something went wrong!
 
 If something isn't working, please open an issue on [GitHub](https://github.com/jaydens-tasty-slop/rockbox/issues)! Don't bother the rockbox folks, since these are unofficial builds.
+
+If it's rockslop-flasher itself that fails (an error while installing or going back to stock), open it on [rockslop's issues]({{ site.repo_url }}/issues) instead.

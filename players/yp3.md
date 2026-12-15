@@ -22,7 +22,8 @@ intro: |-
 
   **Important:** Up and Left on D-Pad are the home guesture!
 
-  **Check it's a YP3 before you flash:** [four look-alikes share its chip](#yp3-family) and need their own builds.
+  **Four look-alikes share its chip.** One build runs on the YP3, YP3-S and YP3-A, but each gets into
+  download mode with a different key: [which one is yours?](#yp3-family)
   
 hardware_notes: |-
   ### Pros
@@ -47,9 +48,10 @@ hardware_notes: |-
   ## Telling the YP3 family apart
   {: #yp3-family }
 
-  Five players use the same chip: the YP3 and four look-alikes. Over USB they look identical: the same IDs, names and serial number,
-  in stock firmware and in download mode. Neither this site nor rockslop's flasher can tell them apart, so
-  check yours by eye. Each needs its own build: one made for another board shows a garbled screen.
+  Five players use the same chip: the YP3 and four look-alikes. Over USB they look identical: the same IDs, names and serial number.
+  One Rockbox build runs on the YP3, YP3-S and YP3-A: it works out which board it's on when it starts.
+  The YP3-T28M and YP3-V aren't supported yet.
+  You still need to know which you have, because each gets into download mode with a different key.
 
   | | YP3 | [YP3-S](/players/yp3-s/) | [YP3-A](/players/yp3-a/) | [YP3-T28M](/players/yp3-t28m/) | [YP3-V](/players/yp3-v/) |
   | --- | --- | --- | --- | --- | --- |
@@ -63,7 +65,7 @@ hardware_notes: |-
   | USB | USB-C | USB-C | Micro-USB | USB-C | ? |
   | Stock Bluetooth name | YP3_… | spark_… | spark_… | YP3_… | ? |
   | **Download mode key** | **Down** | **Left** | **Right** | **Vol Up** | **?** |
-  | Rockbox | Released | In development | In development | Not yet | Not yet |
+  | Rockbox | Released | Released | Released | Not yet | Not yet |
 
   A black YP3-S looks a lot like a YP3, so go by the keys, not the color: printed labels and a slide
   switch on the bottom make a YP3-S; symbols molded into the keys and no switch make a YP3.
