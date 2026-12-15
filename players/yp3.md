@@ -22,7 +22,7 @@ intro: |-
 
   **Important:** Up and Left on D-Pad are the home guesture!
 
-  **Check it's a YP3 before you flash:** [three look-alikes share its chip](#yp3-family) and need their own builds.
+  **Check it's a YP3 before you flash:** [four look-alikes share its chip](#yp3-family) and need their own builds.
   
 hardware_notes: |-
   ### Pros
@@ -47,28 +47,28 @@ hardware_notes: |-
   ## Telling the YP3 family apart
   {: #yp3-family }
 
-  Four players use the same chip: the YP3 and three look-alikes. Over USB they look identical: the same IDs, names and serial number,
+  Five players use the same chip: the YP3 and four look-alikes. Over USB they look identical: the same IDs, names and serial number,
   in stock firmware and in download mode. Neither this site nor rockslop's flasher can tell them apart, so
   check yours by eye. Each needs its own build: one made for another board shows a garbled screen.
 
-  | | YP3 | [YP3-S](/players/yp3-s/) | [YP3-A](/players/yp3-a/) | [YP3-T28M](/players/yp3-t28m/) |
-  | --- | --- | --- | --- | --- |
-  | Keys | D-pad + center only | D-pad + center | D-pad + center | Power, Vol+, Vol- |
-  | Key markings | Symbols molded into the keys | M, VOL and arrows printed on a round pad | MENU, VOL and arrows on a white ring | None |
-  | Turned on and off by | Holding center | Slide switch on the bottom | Slide switch on top | Power key |
-  | Reset pinhole | On the right | None | None | Yes |
-  | Screen | 128x160 | 128x160 | 128x160 | 2.8" touchscreen |
-  | Look | Black, as far as we know | Plastic, in six colors, black included | Aluminum | Metal frame, black |
-  | SD card slot | Left | Right edge | Top | Left |
-  | USB | USB-C | USB-C | Micro-USB | USB-C |
-  | Stock Bluetooth name | YP3_… | spark_… | spark_… | YP3_… |
-  | **Download mode key** | **Down** | **Left** | **Right** | **Vol Up** |
-  | Rockbox | Released | In development | In development | Not yet |
+  | | YP3 | [YP3-S](/players/yp3-s/) | [YP3-A](/players/yp3-a/) | [YP3-T28M](/players/yp3-t28m/) | [YP3-V](/players/yp3-v/) |
+  | --- | --- | --- | --- | --- | --- |
+  | Keys | D-pad + center only | D-pad + center | D-pad + center | Power, Vol+, Vol- | D-pad + center, power and volume on the side |
+  | Key markings | Symbols molded into the keys | M, VOL and arrows printed on a round pad | MENU, VOL and arrows on a white ring | None | Arrows on a round pad |
+  | Turned on and off by | Holding center | Slide switch on the bottom | Slide switch on top | Power key | Power key on the side |
+  | Reset pinhole | On the right | None | None | Yes | ? |
+  | Screen | 128x160 | 128x160 | 128x160 | 2.8" touchscreen | 1.8" |
+  | Look | Black, as far as we know | Plastic, in six colors, black included | Aluminum | Metal frame, black | White or black |
+  | SD card slot | Left | Right edge | Top | Left | ? |
+  | USB | USB-C | USB-C | Micro-USB | USB-C | ? |
+  | Stock Bluetooth name | YP3_… | spark_… | spark_… | YP3_… | ? |
+  | **Download mode key** | **Down** | **Left** | **Right** | **Vol Up** | **?** |
+  | Rockbox | Released | In development | In development | Not yet | Not yet |
 
   A black YP3-S looks a lot like a YP3, so go by the keys, not the color: printed labels and a slide
   switch on the bottom make a YP3-S; symbols molded into the keys and no switch make a YP3.
 
-  YP3-S, YP3-A and YP3-T28M are names we made up: nothing on those players or their boxes says them.
+  YP3-S, YP3-A, YP3-T28M and YP3-V are names we made up: nothing on those players or their boxes says them.
 
   Beware the [YP3-A look-alike](/players/failed/yp3-a-lookalike/), a different model that looks almost
   exactly like the YP3-A but has a mini-USB port and a speaker grill on the back. We never found out
@@ -134,13 +134,20 @@ download:
 
     4. Screen will not turn on, if it turns on the player booted
 
-    ### Exiting Download Mode
-  
-    Press reset button to exit, or press and hold power button for 10+s. 
+    ### Exiting download mode
 
-    > *NOTE:* The player will sit in download mode indefinitely with the screen off, 
-    > make sure to turn it off.
-    
+    1. Unplug USB
+    2. Hold the center key for 10 seconds
+
+    OR 
+
+    1. Unplug USB
+    2. Press reset pinhole
+
+
+    > *NOTE:* Don't leave the player in download mode: the screen stays dark and it doesn't switch itself
+    > off
+
     The YP3 is almost unbrickable, you can always enter download mode (baked into bootloader).
 
     ### Alternative (USB In)

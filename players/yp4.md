@@ -15,7 +15,7 @@ stock_firmware: "v1.3.3 (\"yp4\"; the D30 and M7 run it too)"
 build_quality: { grade: "A-", note: "Molded buttons, a nice screen, hard plastic (no grippy coating), and a pleasing rounded design." }
 
 intro: |-
-  A white or black player with a rounded screen. More buttons, and a surprisingly nice screen with good black levels and
+  A white, black or other-colored player with a rounded screen. More buttons, and a surprisingly nice screen with good black levels and
   vivid colors. Unfortunantly it is rounded though. I quite like it.
 
 
@@ -54,7 +54,7 @@ hardware:
   Physical:
     USB: "USB-C"
     Battery: "?"
-    Case: "Hard white plastic, no grippy coating"
+    Case: "Hard plastic (white, black or another color), no grippy coating"
 
 # --- Getting to download mode ---
 download:
@@ -72,7 +72,15 @@ download:
 
     ### Exiting download mode
 
-    Not tried yet. The reset pinhole on the right is the likely way.
+    1. Unplug USB
+    2. Hold center key for 10s+ 
+    
+    OR
+
+    1. Unplug USB
+    2. Press Reset pinhole
+    
+    > *NOTE:* Don't leave the player in download mode: the screen stays dark and it doesn't switch itself off.
 
   usb:
     stock: { id: "301a:2800", name: "USB2.0 Device (MTP)" }

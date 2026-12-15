@@ -104,6 +104,9 @@ defaults:
       nav_exclude: true
 
 exclude:
+  # Not committed: original photos, and changes held back for a release.
+  - pics
+  - staging
   - Gemfile
   - Gemfile.lock
   - Makefile

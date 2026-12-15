@@ -72,9 +72,9 @@ Player page template. Everything comes from the page's front matter
 
 {{ page.install }}
 
-{% endif %}{% assign has_build = false %}{% if page.state == "released" or page.state == "dev" %}{% assign has_build = true %}{% endif %}{% if page.problems or has_build %}## Known problems
+{% endif %}{% assign has_build = false %}{% if page.state == "released" or page.state == "dev" %}{% assign has_build = true %}{% endif %}{% assign has_problems = false %}{% if page.problems and page.problems != "" %}{% assign has_problems = true %}{% endif %}{% if has_problems or has_build %}## Known problems
 
-{% if page.problems %}{{ page.problems }}
+{% if has_problems %}{{ page.problems }}
 
 {% endif %}{% if has_build %}{% capture bug_body %}Player: {{ page.title }}
 Version (System > Rockbox Info):

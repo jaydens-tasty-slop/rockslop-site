@@ -73,7 +73,10 @@ download:
 
     ### Exiting download mode
 
-    Reset pinhole
+    1. Unplug USB
+    2. Press reset pinhole
+
+    > *NOTE:* Don't leave the player in download mode: the screen stays dark and it doesn't switch itself off.
 
   usb:
     stock: { id: "301a:2801", name: "USB2.0 Device" }

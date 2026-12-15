@@ -78,8 +78,12 @@ download:
 
     ### Exiting download mode
 
-    There's no reset button. Unplug USB: with the switch off, that turns the player off. Slide the
-    switch on to start it normally.
+    1. Unplug device
+    2. Switch off
+
+    (you can also unplug & press and hold center key for 10s+)
+   
+    > *NOTE:* Don't leave the player in download mode: the screen stays dark and it doesn't switch itself off and will drain the battery
 
     Download mode is built into the chip, like the YP3's, so it's always there to recover with.
 
@@ -128,7 +132,7 @@ features:
 # --- Status table (state: a key of _data/states.yml; the development build's) ---
 status:
   Core:
-    - { name: Boot and power-on, state: partial, note: "Boots from the SPI NOR like the YP3. The battery estimate can start near empty right after switch-on." }
+    - { name: Boot and power-on, state: working, note: "Boots from the SPI NOR like the YP3." }
     - { name: Real power-off and wake, state: partial, note: "The slide switch does it. Rockbox's power-off isn't tested here yet." }
     - { name: Recovery to download mode, state: working, note: "Switch off, Left + USB. Rockbox can also send it there over USB." }
   Display & input:
@@ -147,7 +151,7 @@ status:
     - { name: microSD, state: working, note: "" }
     - { name: USB, state: working, note: "" }
   Power:
-    - { name: Battery monitoring, state: partial, note: "Reads the cell. Right after switch-on the estimate starts too low." }
+    - { name: Battery monitoring, state: partial, note: "" }
     - { name: Charging control, state: working, note: "Charge Limit stops at the set level." }
   Software:
     - { name: Real-time clock and alarm, state: partial, note: "Keeps time. Alarm and keeping time across the switch untested." }

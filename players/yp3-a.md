@@ -80,8 +80,12 @@ download:
 
     ### Exiting download mode
 
-    There's no reset button. Unplug USB: with the switch off, that turns the player off. Slide the
-    switch on to start it normally.
+    1. Unplug device
+    2. Switch off
+
+    (you can also unplug & press and hold center key for 10s+)
+   
+    > *NOTE:* Don't leave the player in download mode: the screen stays dark and it doesn't switch itself off and will drain the battery
 
   usb:
     stock: { id: "301a:2801", name: "SMTLINK CARDREADER" }
@@ -119,7 +123,7 @@ features:
   FM radio: unknown
   FM recording: unknown
   Microphone recording: unknown
-  Real power-off and wake: { state: partial, note: "The slide switch turns it off and on. Switching on is fixed in the latest build but not re-tested here yet; Rockbox's own power-off isn't tested." }
+  Real power-off and wake: { state: partial, note: "The slide switch turns it off; Rockbox's own power-off isn't tested." }
   Touchscreen: na
   Real-time clock and alarm: { state: partial, note: "The alarm isn't tested, nor whether the time survives the switch." }
   Charge limit: working
@@ -129,8 +133,8 @@ features:
 # --- Status table (state: a key of _data/states.yml; the development build's) ---
 status:
   Core:
-    - { name: Boot and power-on, state: partial, note: "Boots from the SPI NOR like the YP3. The battery estimate can start near empty right after switch-on." }
-    - { name: Real power-off and wake, state: partial, note: "The slide switch does it. Switch-on fixed, not re-tested on this board yet." }
+    - { name: Boot and power-on, state: partial, note: "Boots from the SPI NOR like the YP3." }
+    - { name: Real power-off and wake, state: partial, note: "" }
     - { name: Recovery to download mode, state: working, note: "Switch off, Right + USB. Rockbox and stock can also be sent there over USB, without the keys." }
   Display & input:
     - { name: LCD 128x160, state: working, note: "ST7735-type, right way up, right colors." }
@@ -148,7 +152,7 @@ status:
     - { name: microSD, state: working, note: "4-bit bus." }
     - { name: USB, state: working, note: "" }
   Power:
-    - { name: Battery monitoring, state: partial, note: "Reads the cell. Right after switch-on the estimate starts too low." }
+    - { name: Battery monitoring, state: partial, note: "" }
     - { name: Charging control, state: working, note: "Charge Limit stops at the set level." }
   Software:
     - { name: Real-time clock and alarm, state: partial, note: "Alarm and keeping time across the switch untested." }
