@@ -1,0 +1,10 @@
+{%- comment -%}
+Stock firmware builds from _data/firmware.yml, as a markdown table.
+`player=<id>`: only that player's rows, without the Player column.
+{%- endcomment -%}
+{%- if include.player -%}{%- assign rows = site.data.firmware | where: "player", include.player -%}{%- else -%}{%- assign rows = site.data.firmware -%}{%- endif -%}
+{%- include players-cols.html -%}
+{% unless include.player %}| Player {% endunless %}| Shown on the player | Fingerprint | rockslop | Notes |
+{% unless include.player %}| --- {% endunless %}| --- | --- | --- | --- |
+{% for f in rows %}{% unless include.player %}{% assign p = all_players | where: "player", f.player | first %}| {% if p %}[{{ p.title }}]({{ p.url | relative_url }}){% else %}Not sure yet{% endif %} {% endunless %}| {% if f.shown and f.shown != "?" %}`{{ f.shown }}`{% else %}?{% endif %} | {% if f.fp %}<code title="SHA-256 {{ f.fp }}">{{ f.fp | slice: 0, 8 }}</code>{% else %}?{% endif %} | {% if f.known %}Recognized{% else %}Not yet{% endif %} | {{ f.note }}{% if f.report %}{% assign r = f.report | split: "#" %}{% if f.note %} ({% else %}({% endif %}[{{ f.report }}](https://github.com/jaydens-tasty-slop/{{ r[0] }}/issues/{{ r[1] }})){% endif %} |
+{% endfor %}{: .fw-table }

@@ -85,4 +85,8 @@ used helps too.
 ## 5. The firmware version (optional but very helpful)
 
 On the player's own (stock) firmware, look in its settings for something like *About*, *System info*
-or *Version*. Copy what it says exactly, or photograph that screen.
+or *Version*. Copy what it says exactly, or photograph that screen. 
+
+You can check [known firmware versions]({{ '/players/firmware/' | relative_url }})
+to see what we already know. Note that often the same version string in the 
+player's UI is used for builds that are actually different byte for byte.

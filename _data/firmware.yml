@@ -1,0 +1,101 @@
+# Stock firmware builds we know of, in player order. Shown on /players/firmware/
+# and, a player's own rows, on its page (_includes/firmware-table.html).
+#
+# player: the player page's `player` id; leave it out when we can't tell
+#   which player it is.
+# shown:  exactly what the stock firmware's About / Info screen says ("?" if
+#   nobody has told us).
+# fp:     rockslop's fingerprint: the SHA-256 of the stock firmware it reads,
+#   as in KNOWN in rockslop-flasher/src/device/backup.rs or a report's
+#   "fw 0xe000-0x1fc000" line. Pages show its first 8 digits. Never a unit
+#   fingerprint or a whole-backup hash: those are one player's own.
+# known:  true when rockslop can tell which player it is: the build is in
+#   KNOWN, or (TS17, TS28) by the player's model text.
+# report: the issue it came from, "rockslop#4" or "rockbox#24".
+# note:   short, optional.
+
+- player: yp3
+  shown: "yp3_2.0.43"
+  fp: 72c3484c208998740a8f7e5e69856947b81dce7a57ade8bc55a4b6f5ac9a9d44
+  known: true
+- player: yp3
+  shown: "yp3_2.0.43"
+  fp: 179d8f0be1a4a44d1b5ee03bf4409055e8c156a03f9ab98d1bf6a5504693fd05
+  known: true
+  report: rockslop#2
+  note: "Sold as the Genai GN-408-1-P: the same version name, another build"
+- player: yp3
+  shown: "yp3_2.0.0 2605281106"
+  report: rockbox#5
+  note: "A newer build"
+
+- player: yp3-s
+  shown: "yp3_2.0.43 2401261610"
+  fp: c5a3e26f050372be223dbdbf9adbfacaf7d84e457d95b4cd1914ccbd4dded338
+  known: true
+- player: yp3-s
+  shown: "yp3_2.0.43 2412061556"
+  fp: 45dad81483a8e69de03b7a532d19211ab51b10d6a2da5331e4696d6e53920e7c
+  known: true
+  report: rockslop#4
+  note: "Some black ones"
+- player: yp3-s
+  shown: "yp3_2.0.43 2308151638"
+  fp: 64f25714b2b9d9d51b90dfcf548d3d9fddfaa82152d22c2fd3b68ec917b6b1b0
+  known: true
+  report: rockslop#6
+  note: "An older build"
+
+- player: yp3-a
+  shown: "yp3_2.0.0 2601231643"
+  fp: bd9e351bae0d1424166807ec8e82ef19c91c81274c8d8c4fbca8376efb7668c4
+  known: true
+- player: yp3-a
+  shown: "yp3_2.0.0 2604221652"
+  fp: 0e27abc980d4229c09c8380eb1bb19de0cd30cf8c9a23e8370051023ab9e700f
+  known: true
+  report: rockbox#24
+  note: "A YP3-A inside a black YP3-S case"
+
+- player: yp3-t28m
+  shown: "yp3_2.0.43 2308311426"
+  fp: 0e625c689ef465a3d5b4e41b6665e61869e28d9f5223316585108f77e142d891
+  known: true
+- player: yp3-t28m
+  shown: "yp3_1.6.20"
+  report: rockslop#5
+  note: "An older build"
+
+- player: yp3-v
+  shown: "MP3-01F"
+  fp: 9bb4c3685a43344a5c35487740e69cfcf975b64286b940eb1170b603df66f596
+  known: true
+  report: rockbox#22
+  note: "No version number"
+
+- player: ts17
+  shown: "V1.0 2025-10-31"
+  fp: 00d56c7165c63e1812a549b968310f978ee558bff6db5e2457615765bb9cf249
+  known: true
+  note: "Player information screen. The date may vary"
+
+- player: ts28
+  shown: "V1.0 2025-09-27"
+  fp: e5dc086e5843c7568bb60f31736f802f13cec8bbdedc5d7f7bd8ac935328aaba
+  known: true
+  note: "Player information screen. The date may vary"
+
+- player: yp4
+  shown: "v1.3.3"
+  fp: 0d1f283f36f949fb5ce42e6ceda2820703b30920885ae62acb20dca9d4a5a4d1
+  known: true
+
+- player: m7
+  shown: "v1.3.7"
+  fp: 2b63bee039bd62486c56f7664885b5050ccef915b5a094f2ee10993373a7fe30
+  known: true
+
+- player: d30
+  shown: "2024-9-12"
+  fp: 1e91e47f2831dcc7cf7e4c6e6bc163705bd7d211d7350799cd1581b5ef045d17
+  known: true

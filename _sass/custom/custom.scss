@@ -70,3 +70,6 @@ blockquote.todo { border-left: 3px dashed #ffc21a; }
 
 // Long repository URLs in the plugin lists wrap instead of widening the table.
 .main td a { overflow-wrap: anywhere; }
+
+// Firmware version strings and fingerprints stay on one line.
+.fw-table td code { white-space: nowrap; }

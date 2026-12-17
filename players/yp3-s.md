@@ -31,8 +31,6 @@ problems: |-
   - **Clock:** sliding the power switch off resets the time, as it does on stock. Hold the center key
     to switch off instead, and the time is kept.
   - **Home:** it's Up + Right (Down + Right works too). Up + Left reads as just Left.
-  - **Black YP3-S:** some have a newer stock build. rockslop accepts it and it should work, but nobody
-    has tried one yet ([rockslop#4](https://github.com/jaydens-tasty-slop/rockslop/issues/4)).
   - **CHIP-8 games:** some diagonal moves can't be pressed.
   - **Bluetooth:** there's no factory Bluetooth address, so Rockbox keeps one on the SD card. A new or
     reformatted card means pairing your headphones again.

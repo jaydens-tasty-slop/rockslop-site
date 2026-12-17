@@ -67,6 +67,13 @@ Player page template. Everything comes from the page's front matter
 
 {{ page.hardware_notes }}
 
+{% endif %}{% assign fw = site.data.firmware | where: "player", id %}{% if fw.size > 0 %}## Known firmware versions
+
+What its stock firmware's About screen says, and the fingerprint rockslop knows it by.
+[Every player's]({{ '/players/firmware/' | relative_url }}) is listed too.
+
+{% include firmware-table.html player=id %}
+
 {% endif %}{% include player-modes.html %}
 {% if page.install %}## Install notes
 

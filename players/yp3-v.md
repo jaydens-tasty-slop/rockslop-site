@@ -12,7 +12,7 @@ name_from: ours
 name_note: "V for its volume keys."
 no_flasher: true    # rockslop stops before writing (E301): no Download button
 blurb: "A YP3 look-alike with power and volume keys on the side. Not supported yet."
-stock_firmware: "? (close to the YP3's, its owner says)"
+stock_firmware: "MP3-01F (no version number)"
 
 intro: |-
   A look-alike of the [YP3](/players/yp3/), sold as the MP3-01F, but featuring power and volume keys on the side.
