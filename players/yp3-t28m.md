@@ -2,7 +2,7 @@
 layout: player
 title: YP3-T28M
 parent: Players
-nav_order: 1.3
+nav_order: 2.2
 permalink: /players/yp3-t28m/
 
 # --- Identity ---

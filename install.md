@@ -44,7 +44,6 @@ Format it as FAT32. Cards of 64 GB and up usually come as exFAT, and rockslop wo
 
 rockslop-flasher will walk you through it
 
-Got a [YP3-S]({{ '/players/yp3-s/' | relative_url }}) or a [YP3-A]({{ '/players/yp3-a/' | relative_url }})? Pick the YP3 in rockslop, then your model under WHICH ONE? on the connect screen. Each player's page lists what's different.
 
 rockslop-flasher can return you to stock whenever you want
 

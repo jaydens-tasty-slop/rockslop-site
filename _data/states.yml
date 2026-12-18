@@ -8,6 +8,7 @@ missing:  { label: Missing,  cls: label-red }
 na:       { label: N/A,      cls: "" }
 released: { label: Released, cls: label-green }
 dev:      { label: In development, cls: label-yellow }
+prerelease: { label: Pre-release, cls: label-yellow }   # a test build: rockslop offers it only with --pre-release
 rejected: { label: Rejected, cls: label-red }
 parked:   { label: Parked,   cls: label-blue }
 triage:   { label: Triage,   cls: label-blue }

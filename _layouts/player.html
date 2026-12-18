@@ -8,11 +8,11 @@ Player page template. Everything comes from the page's front matter
 {%- endcomment -%}
 {%- assign id = page.player -%}
 {{ "# " | append: page.title | markdownify }}
-{% include carousel.html %}
+{% include carousel.html %}{% if page.photo_credit %}<p class="photo-credit">{{ page.photo_credit }}</p>{% endif %}
 {%- capture top -%}
 {% if page.intro %}{{ page.intro }}{% else %}{% include todo.html text="Two or three sentences: what this player is, where it's sold, roughly what it costs, who it suits. Add the sold-as names and brands people will search for." %}{% endif %}
 
-{% unless page.no_flasher %}{% if page.state == "released" or page.state == "dev" %}[Download rockslop]({{ site.releases_url }}){: .btn .btn-primary }
+{% unless page.no_flasher %}{% if page.state == "released" or page.state == "dev" or page.state == "prerelease" %}[Download rockslop]({{ site.releases_url }}){: .btn .btn-primary }
 
 {% endif %}{% endunless %}## At a glance
 
@@ -75,11 +75,15 @@ What its stock firmware's About screen says, and the fingerprint rockslop knows 
 {% include firmware-table.html player=id %}
 
 {% endif %}{% include player-modes.html %}
-{% if page.install %}## Install notes
+{% if page.state == "prerelease" and page.pre_release %}## Install the test build
+
+{{ page.pre_release }}
+
+{% endif %}{% if page.install %}## Install notes
 
 {{ page.install }}
 
-{% endif %}{% assign has_build = false %}{% if page.state == "released" or page.state == "dev" %}{% assign has_build = true %}{% endif %}{% assign has_problems = false %}{% if page.problems and page.problems != "" %}{% assign has_problems = true %}{% endif %}{% if has_problems or has_build %}## Known problems
+{% endif %}{% assign has_build = false %}{% if page.state == "released" or page.state == "dev" or page.state == "prerelease" %}{% assign has_build = true %}{% endif %}{% assign has_problems = false %}{% if page.problems and page.problems != "" %}{% assign has_problems = true %}{% endif %}{% if has_problems or has_build %}## Known problems
 
 {% if has_problems %}{{ page.problems }}
 

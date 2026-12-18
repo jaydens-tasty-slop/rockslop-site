@@ -7,6 +7,18 @@ permalink: /players/
 
 # Players
 
+
+## Player Comparison
+
+{% include player-grid.html %}
+
+
+{% include players-table.html %}
+
+Some players that I tried that couldn't run rockbox are under [Failed Ports]({{ '/players/failed/' | relative_url }}).
+
+
+
 ## Jayden's Recommendations:
 
 * **Best Button Player:** [TS17]({{ '/players/ts17/' | relative_url }})
@@ -38,14 +50,6 @@ permalink: /players/
 
 Shoutout for the [M7]({{ '/players/m7/' | relative_url }}) having satisfying build
 quality, just a mediocre YP3-class screen.
-
-## Player Comparison
-
-{% include player-grid.html %}
-
-{% include players-table.html %}
-
-Some players that I tried that couldn't run rockbox are under [Failed Ports]({{ '/players/failed/' | relative_url }}).
 
 ## OPEN CHALLENGE: Give me a player and I'll sic an LLM on it
 {: #open-challenge }

@@ -2,10 +2,11 @@
 layout: player
 title: YP4
 parent: Players
-nav_order: 4.2
+nav_order: 1.3
 permalink: /players/yp4/
 
 # --- Identity ---
+recommended: "Prettiest Screen"   # on the Players page's recommendations: listed first, with a star
 player: yp4
 state: triage          # a key of _data/states.yml
 name_from: firmware

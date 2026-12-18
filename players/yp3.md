@@ -2,10 +2,11 @@
 layout: player
 title: YP3
 parent: Players
-nav_order: 1
+nav_order: 1.2
 permalink: /players/yp3/
 
 # --- Identity ---
+recommended: "Best Value"   # on the Players page's recommendations: listed first, with a star
 player: yp3
 state: released          # a key of _data/states.yml
 # Where the name comes from: ours (made up: marked * in lists), firmware (stock's own name) or maker.
@@ -22,7 +23,7 @@ intro: |-
 
   **Important:** Up and Left on D-Pad are the home guesture!
 
-  **Four look-alikes share its chip.** One build runs on the YP3, YP3-S and YP3-A, but each gets into
+  **Four look-alikes share its chip.** One build runs on the YP3, YP3-S, YP3-A and YP3-V, but each gets into
   download mode with a different key: [which one is yours?](#yp3-family)
   
 hardware_notes: |-
@@ -49,8 +50,8 @@ hardware_notes: |-
   {: #yp3-family }
 
   Five players use the same chip: the YP3 and four look-alikes. Over USB they look identical: the same IDs, names and serial number.
-  One Rockbox build runs on the YP3, YP3-S and YP3-A: it works out which board it's on when it starts.
-  The YP3-T28M and YP3-V aren't supported yet.
+  One Rockbox build runs on the YP3, YP3-S, YP3-A and YP3-V: it works out which board it's on when it starts.
+
   You still need to know which you have, because each gets into download mode with a different key.
 
   | | YP3 | [YP3-S](/players/yp3-s/) | [YP3-A](/players/yp3-a/) | [YP3-T28M](/players/yp3-t28m/) | [YP3-V](/players/yp3-v/) |
@@ -58,14 +59,14 @@ hardware_notes: |-
   | Keys | D-pad + center only | D-pad + center | D-pad + center | Power, Vol+, Vol- | D-pad + center, power and volume on the side |
   | Key markings | Symbols molded into the keys | M, VOL and arrows printed on a round pad | MENU, VOL and arrows on a white ring | None | Arrows on a round pad |
   | Turned on and off by | Holding center | Slide switch on the bottom | Slide switch on top | Power key | Power key on the side |
-  | Reset pinhole | On the right | None | None | Yes | ? |
+  | Reset pinhole | On the right | None | None | Yes | On the left |
   | Screen | 128x160 | 128x160 | 128x160 | 2.8" touchscreen | 1.8" |
   | Look | Black, as far as we know | Plastic, in six colors, black included | Aluminum | Metal frame, black | White or black |
-  | SD card slot | Left | Right edge | Top | Left | ? |
-  | USB | USB-C | USB-C | Micro-USB | USB-C | ? |
+  | SD card slot | Left | Right edge | Top | Left | Left |
+  | USB | USB-C | USB-C | Micro-USB | USB-C | USB-C |
   | Stock Bluetooth name | YP3_… | spark_… | spark_… | YP3_… | ? |
-  | **Download mode key** | **Down** | **Left** | **Right** | **Vol Up** | **?** |
-  | Rockbox | Released | Released | Released | Not yet | Not yet |
+  | **Download mode key** | **Down** | **Left** | **Right** | **Vol Up** | **Vol Up** |
+  | Rockbox | Released | Released | Released | Not yet | Released |
 
   A black YP3-S looks a lot like a YP3, so go by the keys, not the color: printed labels and a slide
   switch on the bottom make a YP3-S; symbols molded into the keys and no switch make a YP3.
@@ -89,7 +90,13 @@ hardware_notes: |-
   - SD card on the left
   - I think they're all black
 # install: ""
-# problems: ""
+problems: |-
+  - **After the FM radio:** some themes don't leave enough memory for AAC, Opus, Vorbis or WMA files,
+    which then say "Not enough memory to play. Try a lighter theme.". Restarting the player clears it.
+  - **Skipping:** now and then there's a short dropout in the first seconds after skipping to an AAC or
+    Opus song.
+  - **Opus:** some Opus files say "Not enough memory to play"\
+  - skipping into very large folders can take several seconds.
 # battery_note: ""
 
 # --- Also known as ---

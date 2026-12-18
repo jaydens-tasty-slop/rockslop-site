@@ -2,7 +2,7 @@
 layout: player
 title: YP3-A
 parent: Players
-nav_order: 1.2
+nav_order: 2.1
 permalink: /players/yp3-a/
 
 # --- Identity ---
@@ -35,11 +35,10 @@ problems: |-
   - **Headphones:** distortion measures a little higher than the YP3's. We haven't compared it with
     the YP3-A's stock firmware yet.
   - **CHIP-8 games:** some diagonal moves can't be pressed.
-  - **Bluetooth:** there's no factory Bluetooth address, so Rockbox keeps one on the SD card. A new or
-    reformatted card means pairing your headphones again.
   - **Battery life:** not measured against stock yet. It's the YP3's chip, so we don't expect a difference.
   - **As on the YP3:** some Opus files say "Not enough memory to play", and skipping into very large
-    folders can take several seconds.
+    folders can take several seconds. After the FM radio, some themes leave too little memory for AAC,
+    Opus, Vorbis or WMA files: see the [YP3's known problems](/players/yp3/#known-problems).
 install: |-
   Install it with rockslop, following the [install guide](/install/). Three things differ from the YP3:
 
@@ -48,8 +47,8 @@ install: |-
   3. Hold **Right**, not Down, while you plug in USB.
 
   rockslop reads the player before it writes anything, and won't install a build that isn't made for it.
-  The YP3, YP3-S and YP3-A share one build, which works out which board it's on when it starts. Before
-  the first install, rockslop backs up the whole flash to your computer: keep that backup, because it's
+  The YP3, YP3-S, YP3-A and YP3-V share one build, which works out which board it's on when it
+  starts. Before the first install, rockslop backs up the whole flash to your computer: keep that backup, because it's
   how rockslop takes you back to stock.
 
   After installing:
