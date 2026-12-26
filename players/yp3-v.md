@@ -47,7 +47,7 @@ sold_as:
   note: "Sold in white and black."
 
 buy:
-  - { store: AliExpress, url: "https://www.aliexpress.com/item/1005010478808910.html", note: "" }
+  - { store: AliExpress, url: "https://www.aliexpress.com/item/1005010478808910.html", note: "Out of stock (December 26, 2026), may come back at a new link" }
 
 # --- Hardware (one value per row of _data/hardware.yml; "?" = unknown) ---
 hardware:

@@ -30,7 +30,7 @@ sold_as:
   note: "No brand. It comes in the same box as the YP3."
 
 buy:
-  - { store: AliExpress, url: "https://www.aliexpress.us/item/3256812251924708.html", price: "$22.89" }
+  - { store: AliExpress, url: "https://www.aliexpress.us/item/3256812251924708.html", price: "was $22.89", note: "Out of stock (December 26, 2026), may come back at a new link" }
 
 # --- Hardware (one value per row of _data/hardware.yml; "?" = unknown) ---
 hardware:
