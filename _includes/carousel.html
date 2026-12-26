@@ -1,9 +1,9 @@
 {%- comment -%}
-Photo carousel for a player page. Looks for /assets/images/<player>/<player>_<name>.jpg (or .svg)
+Photo carousel for a player page. Looks for /assets/images/<player>/<player>_<name>.jpg
 and shows them in this order, labeled from the file name. Add a photo by
 dropping a file with one of these names in the folder.
 {%- endcomment -%}
-{%- assign order = "marketing,colors,front_rockbox,front_stock,front_stock_info,front,drawing_front,drawing_right,drawing_back,back,left,right,top,bottom,inside,packaging_front,packaging_back,packaging_left,packaging_right,packaging_top,packaging_bottom,manual" | split: "," -%}
+{%- assign order = "marketing,colors,front_rockbox,front_stock,front_stock_info,front,back,left,right,top,bottom,inside,packaging_front,packaging_back,packaging_left,packaging_right,packaging_top,packaging_bottom,manual" | split: "," -%}
 {%- assign prefix = "/assets/images/" | append: page.player | append: "/" -%}
 {%- assign files = site.static_files | where_exp: "f", "f.path contains prefix" -%}
 {%- if files.size > 0 -%}
@@ -19,9 +19,6 @@ dropping a file with one of these names in the folder.
 {%- when "front_rockbox" -%}{%- assign label = "Running Rockbox" -%}
 {%- when "front_stock" -%}{%- assign label = "Running stock firmware" -%}
 {%- when "front_stock_info" -%}{%- assign label = "Stock firmware's device information" -%}
-{%- when "drawing_front" -%}{%- assign label = "Front (rockslop's drawing, not a photo)" -%}
-{%- when "drawing_right" -%}{%- assign label = "Right side (rockslop's drawing, not a photo)" -%}
-{%- when "drawing_back" -%}{%- assign label = "Back (rockslop's drawing, not a photo)" -%}
 {%- else -%}{%- assign label = stem | capitalize -%}
 {%- endcase -%}
 {%- if stem contains "packaging_" -%}{%- assign label = stem | remove: "packaging_" | prepend: "Packaging, " -%}{%- endif %}

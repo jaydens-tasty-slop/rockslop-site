@@ -61,7 +61,6 @@ blockquote.todo { border-left: 3px dashed #ffc21a; }
 .player-grid a { display: block; text-align: center; padding: .5rem; border: 1px solid #2a2c33; border-radius: 4px; background: #15161b; text-decoration: none; }
 .player-grid a:hover { border-color: #ffc21a; }
 .player-grid img { display: block; width: 100%; height: 170px; object-fit: contain; background: #fff; border-radius: 3px; margin-bottom: .5rem; }
-.player-grid img[src$=".svg"] { background: #0b0c0f; }  // rockslop's line drawings
 .player-grid-nophoto { display: flex; align-items: center; justify-content: center; height: 170px; margin-bottom: .5rem; border: 1px dashed #2a2c33; border-radius: 3px; color: $grey-dk-000; font-size: .8rem; }
 .player-grid-name { display: block; font-weight: 600; margin-bottom: .3rem; }
 // Recommended players (`recommended:` in a player page): a gold border and their category.
