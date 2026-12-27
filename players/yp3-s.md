@@ -27,6 +27,10 @@ hardware_notes: |-
   - **Colors:** sold in pink, red, blue, green, black and white, all with printed key labels. A black one
     looks a lot like a YP3: [the family table](/players/yp3/#yp3-family) shows how to tell them apart.
 
+  **Micro-USB version:** we've seen one with a micro-USB port and the card slot on the left. Rockbox
+  runs on it, but pick **YP3-A** in rockslop: its buttons are wired that way. Buttons mixed up? Run
+  `rockslop-cli board-flag set yp3-a`.
+
 problems: |-
   - **Clock:** sliding the power switch off resets the time, as it does on stock. Hold the center key
     to switch off instead, and the time is kept.
