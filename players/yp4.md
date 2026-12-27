@@ -52,7 +52,7 @@ hardware:
     Stock Bluetooth name: "P20 Player_…"
     FM radio: "Yes"
     Microphone: "Yes"
-    Speaker: "? (the box says it has one)"
+    Speaker: "No (though the box says it has one)"
   Physical:
     USB: "USB-C"
     Battery: "?"
