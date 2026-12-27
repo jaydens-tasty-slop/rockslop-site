@@ -7,7 +7,8 @@ permalink: /players/yp3-t28m/
 
 # --- Identity ---
 player: yp3-t28m
-state: triage          # a key of _data/states.yml
+no_flasher: true       # not in rockslop's normal list yet: hides the Download button
+state: dev          # a key of _data/states.yml
 name_from: ours
 name_note: "Touch, 2.8\", metal."
 blurb: "The YP3's chip behind a 2.8\" touchscreen."
@@ -45,7 +46,7 @@ hardware:
     Execute in place (XIP): "Yes, as the YP3"
     Music storage: "microSD (slot on the left)"
   Display & input:
-    Display: "2.8\", ST7789S (240x320, unconfirmed)"
+    Display: "2.8\", 240x320, ST7789S"
     Touch: "Yes (CST726)"
     Buttons: "Power, Vol+, Vol- and a reset pinhole, on the right edge"
   Wireless & audio:

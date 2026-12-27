@@ -8,7 +8,8 @@ permalink: /players/yp4/
 # --- Identity ---
 recommended: "Prettiest Screen"   # on the Players page's recommendations: listed first, with a star
 player: yp4
-state: triage          # a key of _data/states.yml
+no_flasher: true       # not in rockslop's normal list yet: hides the Download button
+state: dev          # a key of _data/states.yml
 name_from: firmware
 name_note: "Its stock firmware calls itself the yp4 firmware."
 blurb: "A YP3-like body around a bigger chip: more keys, twice the RAM, a lovely screen."
@@ -20,7 +21,7 @@ intro: |-
   vivid colors. Unfortunantly it is rounded though. I quite like it.
 
 
-problems: "The screen's resolution isn't confirmed: the manual says 240x296."
+problems: ""
 # hardware_notes: ""
 # install: ""
 # battery_note: ""
@@ -40,10 +41,10 @@ hardware:
   Memory:
     RAM: "1 MiB SRAM"
     Code storage: "4 MiB SPI NOR"
-    Execute in place (XIP): "Probably, as the SL6801 (not proven)"
+    Execute in place (XIP): "Yes"
     Music storage: "microSD (slot on the left)"
   Display & input:
-    Display: "2\" (sold as 1.8\"), GC9307; 240x296 per the manual (unconfirmed)"
+    Display: "2\" (sold as 1.8\"), 240x296, GC9307"
     Touch: "No"
     Buttons: "M, Back, d-pad + center (center is power), reset pinhole"
   Wireless & audio:
