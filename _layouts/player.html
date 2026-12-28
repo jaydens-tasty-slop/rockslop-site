@@ -51,13 +51,17 @@ Player page template. Everything comes from the page's front matter
 {%- else -%}
 {%- assign runs = page.battery | size -%}
 {%- capture bottom -%}
-## Status
+{% if page.status %}## Status
 
-{% if page.status %}{% include status-table.html %}
+{% include status-table.html %}
 
-{% include legend.html %}{% else %}{% include todo.html text="The status table: what works, what doesn't, once there is something to test." %}{% endif %}
+{% include legend.html %}
 
-{% if runs > 0 or page.battery_note %}## Battery life
+{% elsif page.state != "released" %}## Status
+
+{% include todo.html text="The status table: what works, what doesn't, once there is something to test." %}
+
+{% endif %}{% if runs > 0 or page.battery_note %}## Battery life
 
 {% if runs > 0 %}{% include battery-table.html %}
 
@@ -83,9 +87,9 @@ What its stock firmware's About screen says, and the fingerprint rockslop knows 
 
 {{ page.install }}
 
-{% endif %}{% assign has_build = false %}{% if page.state == "released" or page.state == "dev" or page.state == "prerelease" %}{% assign has_build = true %}{% endif %}{% assign has_problems = false %}{% if page.problems and page.problems != "" %}{% assign has_problems = true %}{% endif %}{% if has_problems or has_build %}## Known problems
+{% endif %}{% assign has_build = false %}{% if page.state == "released" or page.state == "dev" or page.state == "prerelease" %}{% assign has_build = true %}{% endif %}{% assign has_problems = false %}{% if page.problems and page.problems != "" %}{% assign has_problems = true %}{% endif %}{% if has_problems or has_build %}{% if has_problems or page.state != "released" %}## Known problems
 
-{% if has_problems %}{{ page.problems }}
+{% endif %}{% if has_problems %}{{ page.problems }}
 
 {% endif %}{% if has_build %}{% capture bug_body %}Player: {{ page.title }}
 Version (System > Rockbox Info):

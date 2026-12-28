@@ -7,14 +7,14 @@ permalink: /players/yp3-c/
 
 # --- Identity ---
 player: yp3-c
-no_flasher: true       # no build for it is out yet: hides the Download button
-state: dev          # a key of _data/states.yml
+state: released          # a key of _data/states.yml
 name_from: ours
-blurb: "YP3 with a clip. In development."
+blurb: "YP3 with a clip."
 stock_firmware: "yp3_2.0.43"
 
 intro: |-
-  YP3 with a clip. In development: [GitHub issue #60](https://github.com/jaydens-tasty-slop/rockbox/issues/60).
+  YP3 with a clip. One owner runs Rockbox on it ([GitHub issue #60](https://github.com/jaydens-tasty-slop/rockbox/issues/60)); radio,
+  recording and battery life haven't been tried on a real one.
 
 problems: ""
 # install: ""
