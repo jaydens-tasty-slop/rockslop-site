@@ -57,7 +57,7 @@ Player page template. Everything comes from the page's front matter
 
 {% include legend.html %}
 
-{% elsif page.state != "released" %}## Status
+{% elsif page.state != "released" and page.state != "triage" %}## Status
 
 {% include todo.html text="The status table: what works, what doesn't, once there is something to test." %}
 

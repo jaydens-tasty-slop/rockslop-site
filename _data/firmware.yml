@@ -66,6 +66,10 @@
   report: rockslop#5
   note: "An older build"
 
+- player: yp3-ts
+  shown: "yp3_2.0.46 2606251846"
+  report: rockbox#66
+
 - player: yp3-v
   shown: "MP3-01F"
   fp: 9bb4c3685a43344a5c35487740e69cfcf975b64286b940eb1170b603df66f596
@@ -99,3 +103,7 @@
   shown: "2024-9-12"
   fp: 1e91e47f2831dcc7cf7e4c6e6bc163705bd7d211d7350799cd1581b5ef045d17
   known: true
+
+- player: p20
+  shown: "V1.3.6 2025-04-27"
+  report: rockbox#67
