@@ -10,11 +10,11 @@ player: yp3-ts
 state: triage          # a key of _data/states.yml
 name_from: ours
 name_note: "Touch + switch."
-blurb: "YP3 with a 2.4\" touchscreen and an on/off switch."
+blurb: "YP3 touchscreen with a power slider."
 stock_firmware: "yp3_2.0.46"
 
 intro: |-
-  YP3 with a 2.4" touchscreen and an on/off switch ([GitHub issue #66](https://github.com/jaydens-tasty-slop/rockbox/issues/66)).
+  YP3 touchscreen with a power slider ([GitHub issue #66](https://github.com/jaydens-tasty-slop/rockbox/issues/66)).
 
   {: .warning }
   **There is no Rockbox for this player yet.** Don't install another player's build on it.
