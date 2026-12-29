@@ -1,7 +1,8 @@
 ---
 layout: player
 title: YP3-A
-parent: Players
+parent: YP3
+grand_parent: Players
 nav_order: 2.1
 permalink: /players/yp3-a/
 

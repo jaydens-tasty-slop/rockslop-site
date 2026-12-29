@@ -1,7 +1,8 @@
 ---
 layout: player
 title: YP3-T24MS
-parent: Players
+parent: YP3
+grand_parent: Players
 nav_order: 2.26
 permalink: /players/yp3-t24ms/
 

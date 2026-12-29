@@ -2,6 +2,8 @@
 layout: player
 title: YP4
 parent: Players
+has_children: true
+has_toc: false
 nav_order: 1.3
 permalink: /players/yp4/
 
