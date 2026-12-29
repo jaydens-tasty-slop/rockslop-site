@@ -66,7 +66,7 @@
   report: rockslop#5
   note: "An older build"
 
-- player: yp3-ts
+- player: yp3-t24ms
   shown: "yp3_2.0.46 2606251846"
   report: rockbox#66
 

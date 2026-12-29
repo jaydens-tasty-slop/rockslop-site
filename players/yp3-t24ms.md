@@ -1,15 +1,15 @@
 ---
 layout: player
-title: YP3-TS
+title: YP3-T24MS
 parent: Players
 nav_order: 2.26
-permalink: /players/yp3-ts/
+permalink: /players/yp3-t24ms/
 
 # --- Identity ---
-player: yp3-ts
+player: yp3-t24ms
 state: triage          # a key of _data/states.yml
 name_from: ours
-name_note: "Touch + switch."
+name_note: "T24M + switch."
 blurb: "YP3 touchscreen with a power slider."
 stock_firmware: "yp3_2.0.46"
 
@@ -50,7 +50,7 @@ hardware:
   Physical:
     USB: "USB-C and 3.5 mm jack at the bottom"
     Battery: "?"
-    Case: "Black (material: ?)"
+    Case: "Black: aluminum frame, glass back"
 
 # --- Getting to download mode ---
 download:
