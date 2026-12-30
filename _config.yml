@@ -107,6 +107,7 @@ exclude:
   # Not committed: original photos, and changes held back for a release.
   - pics
   - staging
+  - tools
   - Gemfile
   - Gemfile.lock
   - Makefile

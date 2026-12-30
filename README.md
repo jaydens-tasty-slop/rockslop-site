@@ -33,6 +33,9 @@ make help
 - **Comparison tables**: `_data/hardware.yml` and `_data/features.yml` hold
   only the row names and their order. The values are in each player's file.
   States are defined in `_data/states.yml`.
+- **Known firmware versions**: `_data/firmware.yml`. Before a push, run
+  `tools/check_firmware.py ROCKSLOP_REPO`: it lists the builds rockslop knows
+  and the table lacks.
 - **Features and ports**: `features/index.md` lists what we added. The apps and
   demos are in `_data/plugins/native.yml`; each port family (Arduboy, Pokitto,
   Flipper Zero, ...) is described in `_data/plugin_families.yml`, with every

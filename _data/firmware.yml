@@ -28,6 +28,18 @@
   shown: "yp3_2.0.0 2605281106"
   report: rockbox#5
   note: "A newer build"
+- player: yp3
+  shown: "yp3_2.0.43"
+  fp: 15732a19b54767621ff4276610bc26531c16a9a778142247240c49ce234e5310
+  known: true
+  report: rockslop#12
+  note: "Some YP3-A players have it too"
+- player: yp3
+  shown: "yp3_2.0.46 2511171203"
+  fp: 0a1d1c5671414390b7b52116840c055b07fb967d8ff68ccce1acac6e562ef8c6
+  known: true
+  report: rockbox#61
+  note: "Sold as the Anko JLR-80852"
 
 - player: yp3-s
   shown: "yp3_2.0.43 2401261610"
@@ -45,6 +57,12 @@
   known: true
   report: rockslop#6
   note: "An older build"
+- player: yp3-s
+  shown: "yp3_2.0.43 2306261109"
+  fp: 4ef060a3ed71fb0179ae1622a048f487a03181dd96c0fcc885d92778ec56eeee
+  known: true
+  report: rockbox#55
+  note: "An older build"
 
 - player: yp3-a
   shown: "yp3_2.0.0 2601231643"
@@ -56,6 +74,25 @@
   known: true
   report: rockbox#24
   note: "A YP3-A inside a black YP3-S case"
+- player: yp3-a
+  shown: "yp3_2.0.0 2604271504"
+  fp: 0badf41ef20a5007708ea275104b00515ed0faea7fe4c4ec3c564e43ca94437f
+  known: true
+  report: rockbox#33
+  note: "Sold as the PHONEPACE M200"
+- player: yp3-a
+  shown: "yp3_2.0.0 2409131252"
+  fp: e5ed28facb3b2011b0850906a2743c86e378cf025ade403f062350b95097ac39
+  known: true
+  report: rockbox#56
+  note: "Sold as the Junglee JNG-5007MP"
+
+- player: yp3-a2
+  shown: "yp3_2.0.43 2404030933"
+  fp: 3b0a847b3cbc707438979c65c9dec780c3651a71b368a57cb78a77f4cadd7297
+  known: true
+  report: rockbox#65
+  note: "Test build only"
 
 - player: yp3-t28m
   shown: "yp3_2.0.43 2308311426"
@@ -72,7 +109,10 @@
 
 - player: yp3-t24ms
   shown: "yp3_2.0.46 2606251846"
+  fp: 59b3db15f2b055f0bcc4eb2ab516444fad76f19ba28242bdd8223b21e0c1d8ca
+  known: true
   report: rockbox#66
+  note: "No Rockbox for it yet"
 
 - player: yp3-v
   shown: "MP3-01F"
@@ -80,6 +120,46 @@
   known: true
   report: rockbox#22
   note: "No version number"
+- player: yp3-v
+  shown: "?"
+  fp: 553dab0ec90f54f89a9521d6de9b6f7fdd352c40b10385d8bd758a651ac01d00
+  known: true
+  report: rockbox#32
+  note: "Sold as the Audiocular M61"
+
+- player: yp3-c
+  shown: "yp3_2.0.43 2312051634"
+  fp: a199807e43ccbd0f943d237460f785e1e4c6b7d890d14c56a347284fa7443027
+  known: true
+  report: rockbox#60
+- player: yp3-c
+  shown: "?"
+  fp: 107df2effbfa2f63660ac0f7a2835ea774af79955d41fb94ddca169046a4bfcb
+  known: true
+
+- player: yp3-b27
+  shown: "yp3_2.0.46_251112"
+  report: rockbox#68
+- player: yp3-b27
+  shown: "?"
+  report: rockbox#68
+  note: "Version 260711"
+
+- player: yp3-cpr
+  shown: "yp3_2.0.0 2409251839"
+  report: rockbox#70
+
+- player: yp3-m800
+  shown: "M800_yp3_2.0.43_0308"
+  report: rockbox#72
+
+- player: mp230
+  shown: "MP230"
+  report: rockbox#42
+- player: mp230
+  shown: "?"
+  report: rockbox#71
+  note: "The K177"
 
 - player: ts17
   shown: "V1.0 2025-10-31"
@@ -110,4 +190,7 @@
 
 - player: p20
   shown: "V1.3.6 2025-04-27"
+  fp: 62dafec7abd0503fe934533022a699687d38cf968696262d72b278d93dbdf1b8
+  known: true
   report: rockbox#67
+  note: "No Rockbox for it yet"
