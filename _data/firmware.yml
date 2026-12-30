@@ -86,13 +86,12 @@
   known: true
   report: rockbox#56
   note: "Sold as the Junglee JNG-5007MP"
-
-- player: yp3-a2
+- player: yp3-a
   shown: "yp3_2.0.43 2404030933"
   fp: 3b0a847b3cbc707438979c65c9dec780c3651a71b368a57cb78a77f4cadd7297
   known: true
   report: rockbox#65
-  note: "Test build only"
+  note: "The YP3-A2 board: test build only"
 
 - player: yp3-t28m
   shown: "yp3_2.0.43 2308311426"

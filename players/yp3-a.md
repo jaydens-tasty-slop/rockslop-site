@@ -21,6 +21,11 @@ intro: |-
   **Watch out for look-alikes:** another aluminum model looks almost exactly like it but isn't a
   YP3-A. Look for a micro-USB port and no speaker grill: [how to tell them apart](#yp3-a-lookalike).
 
+  {: .note }
+  **YP3-A2:** some YP3-As are wired differently inside ([GitHub issue #65](https://github.com/jaydens-tasty-slop/rockbox/issues/65)).
+  rockslop recognizes them and offers a [test build](https://github.com/jaydens-tasty-slop/rockbox/releases/tag/8e6f7061fd-261228-a2),
+  marked PRE. For download mode, try Left first, then Right.
+
 hardware_notes: |-
   How it differs from the YP3:
 
