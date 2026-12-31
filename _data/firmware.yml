@@ -161,7 +161,6 @@
   fp: 2634b4d5bdeeecc4ccec112ddb4acde9db79c56a2eaf28e7ba0ce5f22199aadc
   known: true
   report: rockbox#72
-  note: "Test build only"
 
 - player: ts17
   shown: "V1.0 2025-10-31"
