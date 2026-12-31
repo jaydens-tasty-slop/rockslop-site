@@ -78,6 +78,7 @@ install: |-
 sold_as:
   names:
     - { name: ZYZY, note: "the brand on the box" }
+    - { name: UP-TECH, note: "the brand on the back of a YP3-A2" }
     - { name: "Finesse fPod", note: "a YP3-A3" }
     - { name: K177, note: "a YP3-A3" }
     - { name: MP230, note: "a YP3-A3" }
@@ -106,9 +107,9 @@ hardware:
     Microphone: "? (a MIC hole on the bottom)"
     Speaker: "No"
   Physical:
-    USB: "Micro-USB"
+    USB: "Micro-USB (the K177, a YP3-A3: USB-C)"
     Battery: "?"
-    Case: "Aluminum with plastic end caps (ours is silver)"
+    Case: "Aluminum with plastic end caps (ours is silver; a YP3-A2 came in blue)"
 
 # --- Getting to download mode ---
 download:
