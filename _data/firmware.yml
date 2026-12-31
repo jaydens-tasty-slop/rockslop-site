@@ -92,6 +92,14 @@
   known: true
   report: rockbox#65
   note: "The YP3-A2 board: test build only"
+- player: yp3-a
+  shown: "MP230"
+  report: rockbox#42
+  note: "Another boot loader: no build yet"
+- player: yp3-a
+  shown: "K177"
+  report: rockbox#71
+  note: "Another boot loader: no build yet"
 
 - player: yp3-t28m
   shown: "yp3_2.0.43 2308311426"
@@ -151,14 +159,6 @@
 - player: yp3-m800
   shown: "M800_yp3_2.0.43_0308"
   report: rockbox#72
-
-- player: mp230
-  shown: "MP230"
-  report: rockbox#42
-- player: mp230
-  shown: "?"
-  report: rockbox#71
-  note: "The K177"
 
 - player: ts17
   shown: "V1.0 2025-10-31"
