@@ -27,7 +27,7 @@ intro: |-
   marked PRE. For download mode, try Left first, then Right.
 
   {: .warning #mp230 }
-  **MP230 and K177:** these YP3-As have another boot loader, and there is no build for them yet
+  <span id="yp3-a3"></span>**YP3-A3 (MP230, K177):** these YP3-As have another boot loader, and there is no build for them yet
   ([MP230](https://github.com/jaydens-tasty-slop/rockbox/issues/42), [K177](https://github.com/jaydens-tasty-slop/rockbox/issues/71)).
   The ordinary YP3-A build doesn't fit them, and rockslop refuses to install it (E304).
   The K177 has USB-C, not micro-USB, and "fPod" on the back: [pictures](#k177).

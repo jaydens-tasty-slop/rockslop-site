@@ -95,11 +95,11 @@
 - player: yp3-a
   shown: "MP230"
   report: rockbox#42
-  note: "Another boot loader: no build yet"
+  note: "The YP3-A3 board: no build yet"
 - player: yp3-a
   shown: "K177"
   report: rockbox#71
-  note: "Another boot loader: no build yet"
+  note: "The YP3-A3 board: no build yet"
 
 - player: yp3-t28m
   shown: "yp3_2.0.43 2308311426"
