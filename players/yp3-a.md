@@ -78,6 +78,9 @@ install: |-
 sold_as:
   names:
     - { name: ZYZY, note: "the brand on the box" }
+    - { name: "Finesse fPod", note: "a YP3-A3" }
+    - { name: K177, note: "a YP3-A3" }
+    - { name: MP230, note: "a YP3-A3" }
 
 buy:
   - { store: AliExpress, url: "https://www.aliexpress.us/item/3256809631908053.html", price: "$12.29" }
