@@ -28,7 +28,7 @@ problems: ""
 sold_as:
   names:
     - { name: Drumstone Music Player }
-  note: "[This one on Amazon India](https://www.amazon.in/dp/B0H1HTP83Y) looks the same."
+  note: "[This one on Amazon India](https://www.amazon.in/dp/B0H1HTP83Y) looks the same. The photo is a shop's, of one with CASON on the back."
 
 # --- Hardware (one value per row of _data/hardware.yml; "?" = unknown) ---
 hardware:
