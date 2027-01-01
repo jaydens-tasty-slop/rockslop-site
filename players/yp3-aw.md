@@ -1,13 +1,13 @@
 ---
 layout: player
-title: YP3-W
+title: YP3-AW
 parent: YP3
 grand_parent: Players
 nav_order: 2.65
-permalink: /players/yp3-w/
+permalink: /players/yp3-aw/
 
 # --- Identity ---
-player: yp3-w
+player: yp3-aw
 state: triage          # a key of _data/states.yml
 name_from: ours
 name_note: "Landscape screen."
@@ -16,7 +16,7 @@ stock_firmware: "?"
 
 intro: |-
   A YP3 with a landscape screen and five buttons in a ring ([GitHub issue #76](https://github.com/jaydens-tasty-slop/rockbox/issues/76)).
-  It looks like a click wheel, but there is no touch wheel. Inside it's close to the [YP3-A](/players/yp3-a/).
+  It looks like an iPod nano (3rd generation), but the wheel isn't a touch wheel. Inside it's close to the [YP3-A](/players/yp3-a/).
 
   {: .warning }
   **There is no Rockbox for this player yet.** It needs its own build, and there is no date for one.
