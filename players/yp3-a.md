@@ -21,6 +21,13 @@ intro: |-
   **Watch out for look-alikes:** another aluminum model looks almost exactly like it but isn't a
   YP3-A. Look for a micro-USB port and no speaker grill: [how to tell them apart](#yp3-a-lookalike).
 
+  {: .note #black-case }
+  **Looks like a YP3-S, but is a YP3-A:** a black one with a round pad (M, VOL, previous, next), and an
+  ON/OFF switch and **micro-USB** at the bottom. The speaker is on the back, and there's no brand on it.
+  Pick **YP3-A** in rockslop, and hold Right or M for download mode. With stock version 2603231641
+  ([GitHub issue #75](https://github.com/jaydens-tasty-slop/rockbox/issues/75)) you need
+  rockslop 20270101_091008-507a095 or newer. Rockbox isn't confirmed on that one yet.
+
   {: .note }
   **YP3-A2:** some YP3-As are wired differently inside ([GitHub issue #65](https://github.com/jaydens-tasty-slop/rockbox/issues/65)).
   rockslop recognizes them and offers a [test build](https://github.com/jaydens-tasty-slop/rockbox/releases/tag/8e6f7061fd-261228-a2),
@@ -109,11 +116,11 @@ hardware:
     Stock Bluetooth name: "spark_…"
     FM radio: "?"
     Microphone: "? (a MIC hole on the bottom)"
-    Speaker: "No"
+    Speaker: "No (the one in the black YP3-S case: on the back)"
   Physical:
     USB: "Micro-USB (the K177, a YP3-A3: USB-C)"
     Battery: "?"
-    Case: "Aluminum with plastic end caps (ours is silver; a YP3-A2 came in blue)"
+    Case: "Aluminum with plastic end caps (ours is silver; a YP3-A2 came in blue). Some are in a black YP3-S case"
 
 # --- Getting to download mode ---
 download:

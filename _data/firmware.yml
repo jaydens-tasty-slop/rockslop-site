@@ -88,6 +88,12 @@
   report: rockbox#56
   note: "Sold as the Junglee JNG-5007MP"
 - player: yp3-a
+  shown: "yp3_2.0.0 2603231641"
+  fp: 79ff783caee6d938b068285daf1f2ccc8c93b9e3a23fe47c3da151084ed6cd6c
+  known: true
+  report: rockbox#75
+  note: "In a black YP3-S case; needs rockslop 20270101_091008-507a095 or newer"
+- player: yp3-a
   shown: "yp3_2.0.43 2404030933"
   fp: 3b0a847b3cbc707438979c65c9dec780c3651a71b368a57cb78a77f4cadd7297
   known: true

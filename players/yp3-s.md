@@ -31,6 +31,7 @@ hardware_notes: |-
   **Micro-USB version:** we've seen one with a micro-USB port and the card slot on the left. Rockbox
   runs on it, but pick **YP3-A** in rockslop: its buttons are wired that way. Buttons mixed up? Run
   `rockslop-cli board-flag set yp3-a`. For download mode, hold **Right**, not Left.
+  There's also a [black one](/players/yp3-a/#black-case) that is a YP3-A inside.
 
 problems: |-
   - **Clock:** sliding the power switch off resets the time, as it does on stock. Hold the center key
